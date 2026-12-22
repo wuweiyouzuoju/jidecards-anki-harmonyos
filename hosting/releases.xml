@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>记得闪卡版本更新</title><id>https://jidecards.com/releases.xml</id><link href="https://jidecards.com/releases.xml" rel="self"/><link href="https://jidecards.com/releases/"/><updated>2026-11-14T00:00:00+08:00</updated><author><name>可塑性天赋</name></author><entry><title>记得闪卡 26.11.15.15 更新</title><id>https://jidecards.com/releases/#release-26-11-15-15</id><link href="https://jidecards.com/releases/#release-26-11-15-15"/><updated>2026-11-14T00:00:00+08:00</updated><content type="text">1. 横屏大窗口可以换成侧边栏主页。打开「设置 → 常规 → 横屏大屏主页」，即可把搜索、浏览、同步和新建移到侧边。
-2. 可以手动把卡库同步到华为云空间，也可以查看其他设备的备份。请在各设备登录同一华为账号，并在系统云空间开启记得闪卡的同步。
-3. 文字、模块、按钮和弹窗的颜色与边框可以分别设置，修改后会自动保存。色环与色块拉开了距离，选色时更容易点准。
-4. 添加卡片时可以直接打开白板书画。编辑工具区收紧了间距，也调整了图片操作和输入框的位置。
-5. 重新整理了大屏设置目录和统计页的牌组筛选区域，调整了新增卡片时固定字段的图钉样式。
-6. 调整了菜单、弹窗和玻璃材质，修复部分弹窗被遮罩盖住、内容无法显示的问题。
-7. 修复打开牌组卡片预览，以及添加或编辑卡片时使用富文本输入可能导致的闪退。</content></entry></feed>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>记得闪卡版本更新</title><id>https://jidecards.com/releases.xml</id><link href="https://jidecards.com/releases.xml" rel="self"/><link href="https://jidecards.com/releases/"/><updated>2026-12-19T00:00:00+08:00</updated><author><name>可塑性天赋</name></author><entry><title>记得闪卡 26.12.20.15 更新</title><id>https://jidecards.com/releases/#release-26-12-20-15</id><link href="https://jidecards.com/releases/#release-26-12-20-15"/><updated>2026-12-19T00:00:00+08:00</updated><content type="text">1. 小艺朗读新增「翻页自动朗读」，开启后，每次翻面或切换卡片都会自动朗读当前面的内容。
+2. 修复查看答案后切换应用，再次返回时卡片回到正面的问题。离开期间的时间不计入作答用时。
+3. 优化草稿预览，点击卡片即可查看答案，左右滑动可切换正反面。
+4. 新用户默认使用传统浏览模式，已有用户的浏览偏好保持不变。
+5. 优化玻璃材质的光影、色彩和按钮按压反馈。
+6. 改进菜单、弹窗的展开动画与滑动流畅度。
+7. 优化首页统计卡片的分页指示点，使其跟随滑动同步变化。
+8. 改善部分界面在不同主题色及平板设备上的显示效果。</content></entry></feed>

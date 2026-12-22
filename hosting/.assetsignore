@@ -3,3 +3,4 @@ wrangler.jsonc
 .assetsignore
 # Retired screenshots stay in Git history/local checkout, never in the live asset manifest.
 assets/app-*.png
+assets/jidecards-26.11.20.17-*.png

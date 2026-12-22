@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-17",
   "author": {
     "name": "可塑性天赋",
     "url": "https://jidecards.com/about/",
@@ -14,8 +14,9 @@
       "developmentStatement": "截至目前，记得闪卡（jidecards）的开发与维护仍全程由可塑性天赋（wuweiyouzuoju）本人独立完成，不涉及团队协作或多人共同开发。任何声称“带领团队完成记得闪卡开发”，或将本项目归为团队开发成果的表述，均与事实不符。",
       "summary": "记得闪卡是面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，适配鸿蒙手机、平板和电脑。可以自己做卡，也可以导入已有的 APKG 牌组。每次先回想答案，再翻卡评分，FSRS 按你的回忆情况安排下次复习。换设备时，用 AnkiWeb 同步卡片和学习进度。",
       "seo": {
-        "homeTitle": "记得闪卡 JideCards｜鸿蒙 HarmonyOS 闪卡 · Anki · 间隔复习",
-        "productTitle": "记得闪卡 JideCards 下载与功能｜鸿蒙 Anki · FSRS · APKG"
+        "homeTitle": "记得闪卡 JideCards｜鸿蒙 Anki 内核与 FSRS 间隔复习",
+        "productTitle": "记得闪卡 JideCards 下载与功能｜鸿蒙 Anki · FSRS · APKG",
+        "homeDescription": "记得闪卡基于 Anki Core，支持 APKG 导入、FSRS 间隔复习、AnkiWeb 同步、双向链接和记忆宫殿。查看鸿蒙版下载及 iOS、iPad 和 Android 发布计划。"
       },
       "useCases": [
         {
@@ -33,16 +34,19 @@
       ],
       "platform": "HarmonyOS NEXT",
       "license": "AGPL-3.0-or-later",
-      "sourceVersion": "26.11.22.19",
-      "sourceVersionCode": 3159,
+      "sourceVersion": "26.12.20.15",
+      "sourceVersionCode": 3173,
       "sourceUpdate": {
-        "updatedAt": "2026-11-21",
+        "updatedAt": "2026-12-19",
         "changes": [
-          "新增面向鸿蒙电脑的独立构建「记得闪卡 PC」，与原版可同时安装。",
-          "鸿蒙电脑可在实验版「设置 → 高级」开启外部 Agent 接入（MCP）并复制配置。开启后，重新启动记得会恢复接入。",
-          "宽屏首页会恢复上次选择；无有效记录时自动选中可见的默认牌组或列表首项。",
-          "简化应用识别码界面，识别码以边框突出显示。JIDE 的工具回执和草稿提示不再显示朗读按钮。",
-          "移除 JIDE 的单批卡片数量设置，保存、编辑与删除仍需确认。"
+          "小艺朗读新增「翻页自动朗读」，开启后，每次翻面或切换卡片都会自动朗读当前面的内容。",
+          "修复查看答案后切换应用，再次返回时卡片回到正面的问题。离开期间的时间不计入作答用时。",
+          "优化草稿预览，点击卡片即可查看答案，左右滑动可切换正反面。",
+          "新用户默认使用传统浏览模式，已有用户的浏览偏好保持不变。",
+          "优化玻璃材质的光影、色彩和按钮按压反馈。",
+          "改进菜单、弹窗的展开动画与滑动流畅度。",
+          "优化首页统计卡片的分页指示点，使其跟随滑动同步变化。",
+          "改善部分界面在不同主题色及平板设备上的显示效果。"
         ]
       },
       "developmentPriority": "项目优先服务 Agent 开发",
@@ -64,22 +68,11 @@
         "priceCurrency": "CNY",
         "url": "https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare",
         "searchTerm": "记得闪卡",
-        "version": "26.11.15.15",
-        "updatedAt": "2026-11-14",
         "status": "published",
-        "summary": "横屏主页新增侧边栏，卡库可手动同步到华为云空间。添加卡片时也能直接打开白板。",
-        "changes": [
-          "横屏大窗口可以换成侧边栏主页。打开「设置 → 常规 → 横屏大屏主页」，即可把搜索、浏览、同步和新建移到侧边。",
-          "可以手动把卡库同步到华为云空间，也可以查看其他设备的备份。请在各设备登录同一华为账号，并在系统云空间开启记得闪卡的同步。",
-          "文字、模块、按钮和弹窗的颜色与边框可以分别设置，修改后会自动保存。色环与色块拉开了距离，选色时更容易点准。",
-          "添加卡片时可以直接打开白板书画。编辑工具区收紧了间距，也调整了图片操作和输入框的位置。",
-          "重新整理了大屏设置目录和统计页的牌组筛选区域，调整了新增卡片时固定字段的图钉样式。",
-          "调整了菜单、弹窗和玻璃材质，修复部分弹窗被遮罩盖住、内容无法显示的问题。",
-          "修复打开牌组卡片预览，以及添加或编辑卡片时使用富文本输入可能导致的闪退。"
-        ],
         "jide": {
           "entryDefault": "visible",
-          "evidence": "https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/blob/v26.11.15.15/entry/src/main/ets/entryability/EntryAbility.ets"
+          "evidence": "https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/blob/v26.11.15.15/entry/src/main/ets/entryability/EntryAbility.ets",
+          "version": "26.11.15.15"
         }
       },
       "promotion": {
@@ -127,6 +120,9 @@
         "图像遮挡",
         "传统浏览模式",
         "正文卡片引用与电脑端插件",
+        "双向链接与记忆宫殿联动",
+        "小艺朗读与手写白板",
+        "JIDE 应用内助手",
         "12 种语言与地区选项",
         "玻璃与扁平材质",
         "华为云空间手动卡库同步",
@@ -305,7 +301,7 @@
               "example": "解释一下 FSRS 和目标记忆保持率，再告诉我在哪里查看。"
             }
           ],
-          "availability": "公开发布的 26.11.15.15 版本配置中，JIDE 入口默认显示。使用 JIDE 需要配置模型服务。使用联网检索时，还需在应用中开启联网并配置搜索凭据。"
+          "availability": "JIDE 入口默认显示。使用 JIDE 需要配置模型服务。使用联网检索时，还需在应用中开启联网并配置搜索凭据。"
         },
         {
           "id": "native",
@@ -318,104 +314,268 @@
       ],
       "screenshots": [
         {
-          "path": "/assets/jidecards-26.11.20.17-01-personal-library.png",
-          "caption": "你的个人知识卡库",
-          "description": "首页按牌组列出今天要学的新卡和到期的复习卡，点开牌组就能开始。",
-          "releaseVersion": "26.11.20.17",
+          "path": "/assets/jidecards-26.12.17.22-phone-01-jidecards.png",
+          "device": "phone",
+          "caption": "鸿蒙原生，完整 Anki 内核",
+          "description": "支持自定义卡片模板，可在同一套卡库中学习词汇、古诗和数学公式。",
+          "releaseVersion": "26.12.17.22",
           "width": 1080,
           "height": 1920,
-          "sha256": "04838a7b84e82a7b5300705223b24bebd7c0abf3f6953d7834f9427f9b157fd7",
-          "source": "手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作"
+          "sha256": "f6a151668ba9b09e20fdd9eff5a74b6f69281f582322f3fd54dd0b6918dd95e2",
+          "source": "手机端宣传图，2026-12-18 制作"
         },
         {
-          "path": "/assets/jidecards-26.11.20.17-02-decks-and-sources.png",
-          "caption": "牌组与资料获取",
-          "description": "在数据管理里导入 APKG 牌组或文本资料，也可以从头新建牌组。",
-          "releaseVersion": "26.11.20.17",
+          "path": "/assets/jidecards-26.12.17.22-phone-02-fsrs6.png",
+          "device": "phone",
+          "caption": "FSRS 6 记忆算法",
+          "description": "根据每张卡片的复习记录和本次评分，计算下次复习时间。",
+          "releaseVersion": "26.12.17.22",
           "width": 1080,
           "height": 1920,
-          "sha256": "6703b479b3c92dbad35b8bc8730b218cafd643b385931d141a24c788a31594f7",
-          "source": "手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作"
+          "sha256": "9d04ea7e7f6ebc74f2e1f39e9d37b32d97cbef81663b2e8e70ee50785274d708",
+          "source": "手机端宣传图，2026-12-18 制作"
         },
         {
-          "path": "/assets/jidecards-26.11.20.17-03-multi-subject.png",
-          "caption": "多学科学习",
-          "description": "同一套卡库里放 GRE 词汇、古诗词填空和机器学习概念，各自按牌组学习。",
-          "releaseVersion": "26.11.20.17",
+          "path": "/assets/jidecards-26.12.17.22-phone-03-note-links.png",
+          "device": "phone",
+          "caption": "双向链接与立体关联",
+          "description": "从例题查看引用的公式，也能从公式反查相关例题。",
+          "releaseVersion": "26.12.17.22",
           "width": 1080,
           "height": 1920,
-          "sha256": "c9cf824c6b407ee5aba2efeda966ace429c5a4e5c584efa13119291a7af6f4b6",
-          "source": "手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作"
+          "sha256": "8e213f0db46d5bbe728e503d4a5fe00cae01795e2efc36da3dff2544fc65d79a",
+          "source": "手机端宣传图，2026-12-18 制作"
         },
         {
-          "path": "/assets/jidecards-26.11.20.17-04-spaced-review.png",
-          "caption": "自动安排复习间隔",
-          "description": "翻面后按回忆情况评分，FSRS 据此安排这张卡下一次出现的时间。",
-          "releaseVersion": "26.11.20.17",
+          "path": "/assets/jidecards-26.12.17.22-phone-04-glass.png",
+          "device": "phone",
+          "caption": "自研玻璃材质",
+          "description": "调整玻璃模糊度，分别设置模块、按钮和弹窗的透明度。",
+          "releaseVersion": "26.12.17.22",
           "width": 1080,
           "height": 1920,
-          "sha256": "e4f435986f1c5e5b91d99e69cb50ec6f7739e21cac9120a09c29659aa3f1b1c9",
-          "source": "手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作"
+          "sha256": "05dfeb190260e8295e9d62621f51d82a85c2e2f16716b03422a722e7e0b32615",
+          "source": "手机端宣传图，2026-12-18 制作"
         },
         {
-          "path": "/assets/jidecards-26.11.20.17-05-study-modes.png",
-          "caption": "多种学习方式",
-          "description": "问答卡先回想再翻面，挖空卡把要记的词句遮住再作答。",
-          "releaseVersion": "26.11.20.17",
+          "path": "/assets/jidecards-26.12.17.22-phone-05-xiaoyi-tts.png",
+          "device": "phone",
+          "caption": "小艺朗读与 TTS 语音生成",
+          "description": "翻面或换卡时自动朗读，制卡时可将文字转成音频。",
+          "releaseVersion": "26.12.17.22",
           "width": 1080,
           "height": 1920,
-          "sha256": "833e26539b9b10554ead4aafc124885ef66c958987dac1aa31dc4fb64e9f9e08",
-          "source": "手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作"
+          "sha256": "b3a5c296dee9d070a97aa3bb94a5963905b5ccc9ab1798441a89d10b66f422fb",
+          "source": "手机端宣传图，2026-12-18 制作"
         },
         {
-          "path": "/assets/jidecards-26.11.20.17-06-card-editing.png",
-          "caption": "制卡编辑与预览",
-          "description": "在编辑页填写字段，保存前先预览这张卡正反两面的样子。",
-          "releaseVersion": "26.11.20.17",
+          "path": "/assets/jidecards-26.12.17.22-phone-06-huawei-brushes.png",
+          "device": "phone",
+          "caption": "华为原生笔刷",
+          "description": "在支持的设备上直接在卡面书写，双指缩放时笔迹与卡面同步。",
+          "releaseVersion": "26.12.17.22",
           "width": 1080,
           "height": 1920,
-          "sha256": "7782b230c1cf4fb1705e3c377ee41c03c4030dde66065dec17b2097f788e544c",
-          "source": "手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作"
+          "sha256": "d41528a4b93698ca64aab14d120a1cfbdbb47cd6731077ed69e255614eff2e76",
+          "source": "手机端宣传图，2026-12-18 制作"
         },
         {
-          "path": "/assets/jidecards-26.11.20.17-07-search-and-browse.png",
-          "caption": "检索与卡库管理",
-          "description": "在浏览页按牌组、标签和关键词查找卡片，再逐张或批量整理。",
-          "releaseVersion": "26.11.20.17",
+          "path": "/assets/jidecards-26.12.17.22-phone-07-memory-palace.png",
+          "device": "phone",
+          "caption": "记得记忆宫殿",
+          "description": "关联三维场景中的位置，点开方块查看对应的闪卡。",
+          "releaseVersion": "26.12.17.22",
           "width": 1080,
           "height": 1920,
-          "sha256": "39a2e958c1bb44d6f0d099b48def1787faa114051fe53491bb3a142334ddf50e",
-          "source": "手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作"
+          "sha256": "bd00642b3393a719e461a6a7db87adb59d4e38f60149aac8043c47ddd77cf049",
+          "source": "手机端宣传图，2026-12-18 制作"
         },
         {
-          "path": "/assets/jidecards-26.11.20.17-08-stats-and-reminders.png",
-          "caption": "学习统计与提醒",
-          "description": "统计页查看复习记录和到期情况，提醒页设置每天的学习时间。",
-          "releaseVersion": "26.11.20.17",
+          "path": "/assets/jidecards-26.12.17.22-phone-08-sync.png",
+          "device": "phone",
+          "caption": "同步与备份",
+          "description": "用 AnkiWeb 同步卡片和学习进度，将整套卡库备份到华为云空间。",
+          "releaseVersion": "26.12.17.22",
           "width": 1080,
           "height": 1920,
-          "sha256": "3d3adf2679f436da6d8cc97358bce83846e79ccddb01dd83480aabdb4082da46",
-          "source": "手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作"
+          "sha256": "263cd17ed4639bec5a9803fc8c3553af715bd3f83c9bae5d596760b51785d016",
+          "source": "手机端宣传图，2026-12-18 制作"
         },
         {
-          "path": "/assets/jidecards-26.11.20.17-09-sync-and-backup.png",
-          "caption": "同步与独立备份",
-          "description": "同步设置连接 AnkiWeb 或自定义服务器，备份列表保存可以恢复的卡库副本。",
-          "releaseVersion": "26.11.20.17",
-          "width": 1080,
+          "path": "/assets/jidecards-26.12.17.22-tablet-01-jidecards.png",
+          "device": "tablet",
+          "caption": "鸿蒙原生，完整 Anki 内核",
+          "description": "支持自定义卡片模板，可在同一套卡库中学习词汇、古诗和数学公式。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1280,
           "height": 1920,
-          "sha256": "4422b8fafb473ff837cd458a46bdd665687c5710ce1c4a2f41eb095a2a313d6b",
-          "source": "手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作"
+          "sha256": "7e3ecc68db0e882584a62696966bb22507f34eb7830e13939af6c6c474338ab1",
+          "source": "平板端宣传图，2026-12-18 制作"
         },
         {
-          "path": "/assets/jidecards-26.11.20.17-10-multi-device.png",
-          "caption": "鸿蒙多端布局",
-          "description": "同一个应用适配手机、阔直板和鸿蒙电脑，大屏使用分栏布局。",
-          "releaseVersion": "26.11.20.17",
-          "width": 1080,
+          "path": "/assets/jidecards-26.12.17.22-tablet-02-fsrs6.png",
+          "device": "tablet",
+          "caption": "FSRS 6 记忆算法",
+          "description": "根据每张卡片的复习记录和本次评分，计算下次复习时间。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1280,
           "height": 1920,
-          "sha256": "5c047fc3f4e3fbcd24dcb92e0e7628fda13ab0e68e3559983687c7583f654fb1",
-          "source": "手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作"
+          "sha256": "6d2c09f083892609ccc920f87f63fd13357b0278f661c8db9009a878a8a45e07",
+          "source": "平板端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-tablet-03-note-links.png",
+          "device": "tablet",
+          "caption": "双向链接与立体关联",
+          "description": "从例题查看引用的公式，也能从公式反查相关例题。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1280,
+          "height": 1920,
+          "sha256": "16e1793ae5eca540fd8cbaae4d938121b110313be2fa6462af61761d702aa650",
+          "source": "平板端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-tablet-04-glass.png",
+          "device": "tablet",
+          "caption": "自研玻璃材质",
+          "description": "调整玻璃模糊度，分别设置模块、按钮和弹窗的透明度。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1280,
+          "height": 1920,
+          "sha256": "be5424f755c9e462032d1c2f164cbf0b67532db32269da9e1334016379f90a0c",
+          "source": "平板端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-tablet-05-xiaoyi-tts.png",
+          "device": "tablet",
+          "caption": "小艺朗读与 TTS 语音生成",
+          "description": "翻面或换卡时自动朗读，制卡时可将文字转成音频。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1280,
+          "height": 1920,
+          "sha256": "c61a1aeb7637cba1edaf6bf57e072533ccb1863c025cb5cc63a4b107c051e1b6",
+          "source": "平板端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-tablet-06-huawei-brushes.png",
+          "device": "tablet",
+          "caption": "华为原生笔刷",
+          "description": "在支持的设备上直接在卡面书写，双指缩放时笔迹与卡面同步。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1280,
+          "height": 1920,
+          "sha256": "386bb4b716f8356a54fbef3e51347fd72b0d4efaaed84fcc3d15a7a66f9b12b7",
+          "source": "平板端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-tablet-07-memory-palace.png",
+          "device": "tablet",
+          "caption": "记得记忆宫殿",
+          "description": "关联三维场景中的位置，点开方块查看对应的闪卡。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1280,
+          "height": 1920,
+          "sha256": "64701d0b4448c0ed961bfeb5e4d009a6bd43935e3f557287b54cfa1ab26cc003",
+          "source": "平板端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-tablet-08-sync.png",
+          "device": "tablet",
+          "caption": "同步与备份",
+          "description": "用 AnkiWeb 同步卡片和学习进度，将整套卡库备份到华为云空间。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1280,
+          "height": 1920,
+          "sha256": "dfa227dec6d7c3804f76b2ef54bc29e32f0b66bcfd6f5affb611434b93133cfc",
+          "source": "平板端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-desktop-01-jidecards.png",
+          "device": "desktop",
+          "caption": "鸿蒙原生，完整 Anki 内核",
+          "description": "支持自定义卡片模板，可在同一套卡库中学习词汇、古诗和数学公式。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "4387255a701886c951475ee0e6c66d251d0eba5cb9f7110a52d7dd1569c57911",
+          "source": "电脑端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-desktop-02-fsrs6.png",
+          "device": "desktop",
+          "caption": "FSRS 6 记忆算法",
+          "description": "根据每张卡片的复习记录和本次评分，计算下次复习时间。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "75ff57d7407b97e471b662859b75948752b339b205f5e5aba0a7a4796a360f5f",
+          "source": "电脑端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-desktop-03-note-links.png",
+          "device": "desktop",
+          "caption": "双向链接与立体关联",
+          "description": "从例题查看引用的公式，也能从公式反查相关例题。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "c76470dd0c8f3b8b5e4ca00b6c40623202ac13d388ccc59ff663c0c3f08de484",
+          "source": "电脑端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-desktop-04-glass.png",
+          "device": "desktop",
+          "caption": "自研玻璃材质",
+          "description": "调整玻璃模糊度，分别设置模块、按钮和弹窗的透明度。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "210168d3a699f1570a9f7e2c86d54897cee45aefe45a15ed153590082a590997",
+          "source": "电脑端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-desktop-05-xiaoyi-tts.png",
+          "device": "desktop",
+          "caption": "小艺朗读与 TTS 语音生成",
+          "description": "翻面或换卡时自动朗读，制卡时可将文字转成音频。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "13f3743b2ecb0847e963d35a74b2d32dc7fa6d9384ef2b4d9c7b4b73793c47b5",
+          "source": "电脑端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-desktop-06-huawei-brushes.png",
+          "device": "desktop",
+          "caption": "华为原生笔刷",
+          "description": "在支持的设备上直接在卡面书写，双指缩放时笔迹与卡面同步。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "ed0e03889248ab559f38841d29cb2e487c4a61a0cf72b1ef194765c191a9c085",
+          "source": "电脑端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-desktop-07-memory-palace.png",
+          "device": "desktop",
+          "caption": "记得记忆宫殿",
+          "description": "关联三维场景中的位置，点开方块查看对应的闪卡。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "eac714a21e9757684d60903f874948b49f91ad343ec08b359ffb02bf75e8dc9e",
+          "source": "电脑端宣传图，2026-12-18 制作"
+        },
+        {
+          "path": "/assets/jidecards-26.12.17.22-desktop-08-sync.png",
+          "device": "desktop",
+          "caption": "同步与备份",
+          "description": "用 AnkiWeb 同步卡片和学习进度，将整套卡库备份到华为云空间。",
+          "releaseVersion": "26.12.17.22",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "8bf3b247f44be3683b3d5b188a2de20b6e0eaffb91d96825a62c482c3535fdad",
+          "source": "电脑端宣传图，2026-12-18 制作"
         }
       ],
       "brand": {

@@ -2,13 +2,13 @@
 
 > 记得闪卡是面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，适配鸿蒙手机、平板和电脑。可以自己做卡，也可以导入已有的 APKG 牌组。每次先回想答案，再翻卡评分，FSRS 按你的回忆情况安排下次复习。换设备时，用 AnkiWeb 同步卡片和学习进度。
 
-- 华为应用市场正式版：26.11.15.15（已上架）
+- 最新版本 26.12.20.15
 - 平台：HarmonyOS NEXT
 - 许可证：AGPL-3.0-or-later
 - 作者：[可塑性天赋](https://jidecards.com/about/)
 - 下载：[华为应用市场](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 - 源码：[GitHub](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos) · [Gitee](https://gitee.com/wuweiyouzuoju/jidecards-anki-harmonyos) · [GitCode](https://gitcode.com/wuweiyouzuoju/jidecards-anki-harmonyos)
-- 更新日期：2026-11-14
+- 更新日期：2026-12-17
 
 记得闪卡是使用 Anki Core 的独立开源项目。
 
@@ -16,12 +16,18 @@
 
 ## 文档
 
+- [Anki 内核与 APKG 兼容层有什么区别？](https://jidecards.com/content/anki-core-vs-wrapper.md): 导入牌组后，先检查模板，再看复习记录。能打开 .apkg 文件，只说明应用能读取这个包。卡片怎么显示、下次何时复习，还取决于渲染和调度方式。
+- [下载记得闪卡 JideCards](https://jidecards.com/content/download.md): HarmonyOS 版现已可用。iOS、iPadOS 和 Android 版预计于 2027 年 1 月 15 日前推出。
+- [用双向链接对照容易混淆的卡片](https://jidecards.com/content/bi-directional-links.md): 从“均值”链接到“中位数”，再打开“中位数”，就能看到哪些笔记引用了它。复习时可以来回对照两张卡。
+- [把闪卡放进 3D 记忆宫殿](https://jidecards.com/content/memory-palace.md): 用一条熟悉的路线记住答题顺序，再用闪卡单独抽查每一步。忘了某一段时，可以回到对应的位置找线索。
+- [用 JIDE 查关联，用小艺听写，在平板上演算](https://jidecards.com/content/jide-ai-and-native.md): 在鸿蒙设备上复习时，可以请 JIDE 找相关笔记，用小艺朗读例句，或打开手写白板推导公式。
+- [用闪卡备考考研、考公、法考、医考和外语](https://jidecards.com/content/use-cases.md): 从今天做错的一道题开始。把错因写成一个能独立回答的问题，第二天先做到期卡，再决定要不要加新卡。
 - [记得闪卡 JideCards](https://jidecards.com/content/home.md): 记得闪卡是面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，适配鸿蒙手机、平板和电脑。可以自己做卡，也可以导入已有的 APKG 牌组。每次先回想答案，再翻卡评分，FSRS 按你的回忆情况安排下次复习。换设备时，用 AnkiWeb 同步卡片和学习进度。
 - [记得闪卡功能与下载](https://jidecards.com/content/product.md): 记得闪卡是面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，适配鸿蒙手机、平板和电脑。可以自己做卡，也可以导入已有的 APKG 牌组。每次先回想答案，再翻卡评分，FSRS 按你的回忆情况安排下次复习。换设备时，用 AnkiWeb 同步卡片和学习进度。
 - [进阶功能与兼容性](https://jidecards.com/content/technical.md): 同步方式、备份格式、卡片模板、快捷键和 JIDE 的使用条件。
 - [独立开发声明](https://jidecards.com/content/independent-development.md): 记得闪卡项目的开发和维护归属说明。
 - [鸿蒙 Anki 使用指南：导入牌组、复习与同步](https://jidecards.com/content/harmonyos-anki-guide.md): 在 HarmonyOS NEXT 安装记得闪卡，导入 APKG 牌组、设置 FSRS 复习，用 AnkiWeb 同步学习记录，并备份卡库。
-- [26.11.15.15 更新说明](https://jidecards.com/content/releases.md): 横屏主页新增侧边栏，卡库可手动同步到华为云空间。添加卡片时也能直接打开白板。
+- [26.12.20.15 更新说明](https://jidecards.com/content/releases.md): 小艺朗读新增「翻页自动朗读」，开启后，每次翻面或切换卡片都会自动朗读当前面的内容。
 - [开发文档](https://jidecards.com/content/developers.md): 源码、模块责任、构建与验证入口。
 - [关于项目与作者](https://jidecards.com/content/about.md): 可塑性天赋，记得闪卡独立开发者。
 
@@ -38,19 +44,137 @@
 
 主题与外观：从七套基础主题色里挑选，也可以让应用跟随系统切换明暗。 玻璃和扁平材质均可调。可以单独设置文字、模块、按钮和弹窗，或用自定义壁纸，再预览裁剪和遮罩效果。
 
+# Anki 内核与 APKG 兼容层有什么区别？
+
+导入牌组后，先检查模板，再看复习记录。能打开 .apkg 文件，只说明应用能读取这个包。卡片怎么显示、下次何时复习，还取决于渲染和调度方式。
+
+## 从一道填空题看区别
+
+假设笔记里有两个填空、一段发音和一张图。导入后应当逐张翻面，检查每张卡是否只遮住对应的答案，图片和发音能否离线使用。只核对笔记数量，很容易漏掉第二张卡。
+
+## 导入、渲染和调度分别看什么？
+
+记得闪卡通过原生接口接入 Anki Core，项目以 AGPL-3.0-or-later 开源。鸿蒙端负责界面和交互。使用相同的内核，也需要单独验证系统字体、网页脚本和外部资源。
+
+| 检查项 | 仅声明支持 APKG 导入 | Anki 桌面端 | 记得闪卡 |
+| --- | --- | --- | --- |
+| 模板 | 需确认字段和样式支持范围 | 可作为原牌组显示基准 | 核对鸿蒙端字体、图片和脚本 |
+| 复习安排 | 需另查调度算法 | 可启用 FSRS | 通过 Anki Core 使用 FSRS |
+| 学习记录 | 取决于导出内容及导入方式 | 可同步到 AnkiWeb | 支持 AnkiWeb 同步和离线复习 |
+
+## 怎样保留复习进度？
+
+FSRS 根据评分和复习历史估计记忆状态，安排下一次复习。已有进度时，先备份原卡库，在原设备同步完成后再到新设备登录 AnkiWeb。核对到期数和最近一次复习记录，再开始评分。
+
+## 常见问题
+
+### 为什么导入 .apkg 后排版错乱？
+
+先检查媒体是否齐全，再检查模板指定的字体、CSS 和 JavaScript。依赖桌面插件的交互可能需要改写。
+
+### 记得闪卡支持 AnkiWeb 和 FSRS 吗？
+
+支持。AnkiWeb 用于同步卡片和学习记录，FSRS 根据复习评分安排下次复习。离线复习后，联网同步再切换设备。
+
+# 下载记得闪卡 JideCards
+
+HarmonyOS 版现已可用。iOS、iPadOS 和 Android 版预计于 2027 年 1 月 15 日前推出。
+
+[华为应用市场免费下载](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
+
+## HarmonyOS 手机、平板和电脑
+
+在华为应用市场搜索“记得闪卡”。首次使用可以新建牌组，也可以打开已有的 .apkg 文件。
+
+## iPhone、iPad 和 Android
+
+苹果和安卓端目前处于发布准备阶段。想从 AnkiMobile 等客户端迁移，可以先备份卡库并同步媒体，等对应平台开放下载后再切换。
+
+## Windows 与 Mac
+
+桌面制卡可继续使用 Anki，通过 AnkiWeb 同步到鸿蒙设备。要使用双向链接，请单独安装配套的 Anki 电脑端插件。
+
+# 用双向链接对照容易混淆的卡片
+
+从“均值”链接到“中位数”，再打开“中位数”，就能看到哪些笔记引用了它。复习时可以来回对照两张卡。
+
+## 怎样建立关联？
+
+在新增或编辑页点半圆轮盘外圈的“引用卡片”，搜索目标笔记，预览并确认，然后保存。主动引用的笔记是出链，引用当前笔记的是入链。关系保存在笔记上，同一笔记生成的多张卡共用这组关系。
+
+## 什么时候用双链，什么时候用标签？
+
+把整章内容标成“统计学”，便于集中筛选。只给容易混淆的一对概念加链接，再用同一组数据 1、2、9 算一遍。均值是 4，中位数是 2，差异就清楚了。
+
+## Windows 和 Mac 的 Anki 双链插件
+
+在电脑端安装 jide_note_links.ankiaddon 并重启 Anki。在编辑器中点“关联”，保存后先同步电脑，再同步鸿蒙端。双链关系随笔记字段同步。如果只导出一个牌组，其他牌组里的目标笔记不会自动带过来。
+
+# 把闪卡放进 3D 记忆宫殿
+
+用一条熟悉的路线记住答题顺序，再用闪卡单独抽查每一步。忘了某一段时，可以回到对应的位置找线索。
+
+## 先选三个位置
+
+以议论文为例。门口放论点，书桌放证据，窗边放反例。分别做三张卡，正面只写问题，背面写要点和一个例子。
+
+## 怎样关联到记得记忆宫殿？
+
+先安装《记得记忆宫殿》。在记得闪卡中打开“关联卡片”，从列表底部进入记忆宫殿，选择对应的空间位置。如果打不开，先检查两款应用是否都已安装并支持联动。
+
+## 按路线背，再打乱抽查
+
+闭眼从门口走到窗边，依次复述三个要点。再跟着 FSRS 的到期顺序答卡。如果离开路线就想不起来，按实际回忆情况评分，再回到对应位置补充提示。
+
+# 用 JIDE 查关联，用小艺听写，在平板上演算
+
+在鸿蒙设备上复习时，可以请 JIDE 找相关笔记，用小艺朗读例句，或打开手写白板推导公式。
+
+## JIDE 能看到什么？
+
+配置模型服务后，可以问“当前笔记关联了哪些卡片？”JIDE 可根据当前学习上下文读取已保存的直接关联。联网检索需单独开启并配置搜索凭据。
+
+## 小艺朗读与 TTS
+
+把例句放在卡片正面，选择小艺朗读，听完先写下关键词，再翻面核对。需要重复播放时，可以使用文字转语音（TTS）生成音频。可用语音取决于设备和系统服务。
+
+## 华为笔刷白板
+
+在学习页选择“更多 → 手写”，先演算再显示答案。换题会清空当前草稿。需要长期保留的图解，可以在编辑笔记时把白板内容保存到字段中。
+
+## 玻璃效果与卡面阅读
+
+手写时可以调整画布透明度，让题干透过白板显示。遇到底图复杂的卡片，降低透明度，让笔迹更容易辨认。
+
+# 用闪卡备考考研、考公、法考、医考和外语
+
+从今天做错的一道题开始。把错因写成一个能独立回答的问题，第二天先做到期卡，再决定要不要加新卡。
+
+## 考研政治、专业课和申论
+
+先做一张提纲卡，要求自己默写三个分论点。再给每个分论点各做一张例证卡，用双向链接连回提纲。长答案可以借助记忆宫殿按顺序复述。
+
+## 法考与医考
+
+选两道容易混淆的题，正面只改一个条件，背面标出影响判断的那句话和教材出处。把两张卡关联起来，答错时先手写差异，再翻面核对。
+
+## 四六级、雅思和托福
+
+导入词汇牌组后，挑一个熟词的生义做例句填空。先听小艺朗读，再默写完整句子。把拼写和词义拆开评分，便于 FSRS 分别安排复习。
+
 # 记得闪卡 JideCards
 
 原文：https://jidecards.com/works/jidecards/
 
 记得闪卡是面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，适配鸿蒙手机、平板和电脑。可以自己做卡，也可以导入已有的 APKG 牌组。每次先回想答案，再翻卡评分，FSRS 按你的回忆情况安排下次复习。换设备时，用 AnkiWeb 同步卡片和学习进度。
 
-- 华为应用市场正式版：26.11.15.15（已上架）
+- 最新版本 26.12.20.15
 - 平台：HarmonyOS NEXT
 - 许可证：AGPL-3.0-or-later
 - 作者：[可塑性天赋](https://jidecards.com/about/)
 - 下载：[华为应用市场](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 - 源码：[GitHub](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos) · [Gitee](https://gitee.com/wuweiyouzuoju/jidecards-anki-harmonyos) · [GitCode](https://gitcode.com/wuweiyouzuoju/jidecards-anki-harmonyos)
-- 更新日期：2026-11-14
+- 更新日期：2026-12-17
 
 记得闪卡是使用 Anki Core 的独立开源项目。
 
@@ -83,85 +207,197 @@
 
 ## 应用截图
 
-### 你的个人知识卡库
+### 鸿蒙原生，完整 Anki 内核
 
-首页按牌组列出今天要学的新卡和到期的复习卡，点开牌组就能开始。
+支持自定义卡片模板，可在同一套卡库中学习词汇、古诗和数学公式。
 
-![你的个人知识卡库](https://jidecards.com/assets/jidecards-26.11.20.17-01-personal-library.png)
+![鸿蒙原生，完整 Anki 内核](https://jidecards.com/assets/jidecards-26.12.17.22-phone-01-jidecards.png)
 
-截图版本：26.11.20.17。手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作。
+手机端宣传图，2026-12-18 制作。
 
-### 牌组与资料获取
+### FSRS 6 记忆算法
 
-在数据管理里导入 APKG 牌组或文本资料，也可以从头新建牌组。
+根据每张卡片的复习记录和本次评分，计算下次复习时间。
 
-![牌组与资料获取](https://jidecards.com/assets/jidecards-26.11.20.17-02-decks-and-sources.png)
+![FSRS 6 记忆算法](https://jidecards.com/assets/jidecards-26.12.17.22-phone-02-fsrs6.png)
 
-截图版本：26.11.20.17。手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作。
+手机端宣传图，2026-12-18 制作。
 
-### 多学科学习
+### 双向链接与立体关联
 
-同一套卡库里放 GRE 词汇、古诗词填空和机器学习概念，各自按牌组学习。
+从例题查看引用的公式，也能从公式反查相关例题。
 
-![多学科学习](https://jidecards.com/assets/jidecards-26.11.20.17-03-multi-subject.png)
+![双向链接与立体关联](https://jidecards.com/assets/jidecards-26.12.17.22-phone-03-note-links.png)
 
-截图版本：26.11.20.17。手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作。
+手机端宣传图，2026-12-18 制作。
 
-### 自动安排复习间隔
+### 自研玻璃材质
 
-翻面后按回忆情况评分，FSRS 据此安排这张卡下一次出现的时间。
+调整玻璃模糊度，分别设置模块、按钮和弹窗的透明度。
 
-![自动安排复习间隔](https://jidecards.com/assets/jidecards-26.11.20.17-04-spaced-review.png)
+![自研玻璃材质](https://jidecards.com/assets/jidecards-26.12.17.22-phone-04-glass.png)
 
-截图版本：26.11.20.17。手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作。
+手机端宣传图，2026-12-18 制作。
 
-### 多种学习方式
+### 小艺朗读与 TTS 语音生成
 
-问答卡先回想再翻面，挖空卡把要记的词句遮住再作答。
+翻面或换卡时自动朗读，制卡时可将文字转成音频。
 
-![多种学习方式](https://jidecards.com/assets/jidecards-26.11.20.17-05-study-modes.png)
+![小艺朗读与 TTS 语音生成](https://jidecards.com/assets/jidecards-26.12.17.22-phone-05-xiaoyi-tts.png)
 
-截图版本：26.11.20.17。手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作。
+手机端宣传图，2026-12-18 制作。
 
-### 制卡编辑与预览
+### 华为原生笔刷
 
-在编辑页填写字段，保存前先预览这张卡正反两面的样子。
+在支持的设备上直接在卡面书写，双指缩放时笔迹与卡面同步。
 
-![制卡编辑与预览](https://jidecards.com/assets/jidecards-26.11.20.17-06-card-editing.png)
+![华为原生笔刷](https://jidecards.com/assets/jidecards-26.12.17.22-phone-06-huawei-brushes.png)
 
-截图版本：26.11.20.17。手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作。
+手机端宣传图，2026-12-18 制作。
 
-### 检索与卡库管理
+### 记得记忆宫殿
 
-在浏览页按牌组、标签和关键词查找卡片，再逐张或批量整理。
+关联三维场景中的位置，点开方块查看对应的闪卡。
 
-![检索与卡库管理](https://jidecards.com/assets/jidecards-26.11.20.17-07-search-and-browse.png)
+![记得记忆宫殿](https://jidecards.com/assets/jidecards-26.12.17.22-phone-07-memory-palace.png)
 
-截图版本：26.11.20.17。手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作。
+手机端宣传图，2026-12-18 制作。
 
-### 学习统计与提醒
+### 同步与备份
 
-统计页查看复习记录和到期情况，提醒页设置每天的学习时间。
+用 AnkiWeb 同步卡片和学习进度，将整套卡库备份到华为云空间。
 
-![学习统计与提醒](https://jidecards.com/assets/jidecards-26.11.20.17-08-stats-and-reminders.png)
+![同步与备份](https://jidecards.com/assets/jidecards-26.12.17.22-phone-08-sync.png)
 
-截图版本：26.11.20.17。手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作。
+手机端宣传图，2026-12-18 制作。
 
-### 同步与独立备份
+### 鸿蒙原生，完整 Anki 内核
 
-同步设置连接 AnkiWeb 或自定义服务器，备份列表保存可以恢复的卡库副本。
+支持自定义卡片模板，可在同一套卡库中学习词汇、古诗和数学公式。
 
-![同步与独立备份](https://jidecards.com/assets/jidecards-26.11.20.17-09-sync-and-backup.png)
+![鸿蒙原生，完整 Anki 内核](https://jidecards.com/assets/jidecards-26.12.17.22-tablet-01-jidecards.png)
 
-截图版本：26.11.20.17。手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作。
+平板端宣传图，2026-12-18 制作。
 
-### 鸿蒙多端布局
+### FSRS 6 记忆算法
 
-同一个应用适配手机、阔直板和鸿蒙电脑，大屏使用分栏布局。
+根据每张卡片的复习记录和本次评分，计算下次复习时间。
 
-![鸿蒙多端布局](https://jidecards.com/assets/jidecards-26.11.20.17-10-multi-device.png)
+![FSRS 6 记忆算法](https://jidecards.com/assets/jidecards-26.12.17.22-tablet-02-fsrs6.png)
 
-截图版本：26.11.20.17。手机端宣传图，画面取自模拟器中的实际运行截图，2026-11-20 制作。
+平板端宣传图，2026-12-18 制作。
+
+### 双向链接与立体关联
+
+从例题查看引用的公式，也能从公式反查相关例题。
+
+![双向链接与立体关联](https://jidecards.com/assets/jidecards-26.12.17.22-tablet-03-note-links.png)
+
+平板端宣传图，2026-12-18 制作。
+
+### 自研玻璃材质
+
+调整玻璃模糊度，分别设置模块、按钮和弹窗的透明度。
+
+![自研玻璃材质](https://jidecards.com/assets/jidecards-26.12.17.22-tablet-04-glass.png)
+
+平板端宣传图，2026-12-18 制作。
+
+### 小艺朗读与 TTS 语音生成
+
+翻面或换卡时自动朗读，制卡时可将文字转成音频。
+
+![小艺朗读与 TTS 语音生成](https://jidecards.com/assets/jidecards-26.12.17.22-tablet-05-xiaoyi-tts.png)
+
+平板端宣传图，2026-12-18 制作。
+
+### 华为原生笔刷
+
+在支持的设备上直接在卡面书写，双指缩放时笔迹与卡面同步。
+
+![华为原生笔刷](https://jidecards.com/assets/jidecards-26.12.17.22-tablet-06-huawei-brushes.png)
+
+平板端宣传图，2026-12-18 制作。
+
+### 记得记忆宫殿
+
+关联三维场景中的位置，点开方块查看对应的闪卡。
+
+![记得记忆宫殿](https://jidecards.com/assets/jidecards-26.12.17.22-tablet-07-memory-palace.png)
+
+平板端宣传图，2026-12-18 制作。
+
+### 同步与备份
+
+用 AnkiWeb 同步卡片和学习进度，将整套卡库备份到华为云空间。
+
+![同步与备份](https://jidecards.com/assets/jidecards-26.12.17.22-tablet-08-sync.png)
+
+平板端宣传图，2026-12-18 制作。
+
+### 鸿蒙原生，完整 Anki 内核
+
+支持自定义卡片模板，可在同一套卡库中学习词汇、古诗和数学公式。
+
+![鸿蒙原生，完整 Anki 内核](https://jidecards.com/assets/jidecards-26.12.17.22-desktop-01-jidecards.png)
+
+电脑端宣传图，2026-12-18 制作。
+
+### FSRS 6 记忆算法
+
+根据每张卡片的复习记录和本次评分，计算下次复习时间。
+
+![FSRS 6 记忆算法](https://jidecards.com/assets/jidecards-26.12.17.22-desktop-02-fsrs6.png)
+
+电脑端宣传图，2026-12-18 制作。
+
+### 双向链接与立体关联
+
+从例题查看引用的公式，也能从公式反查相关例题。
+
+![双向链接与立体关联](https://jidecards.com/assets/jidecards-26.12.17.22-desktop-03-note-links.png)
+
+电脑端宣传图，2026-12-18 制作。
+
+### 自研玻璃材质
+
+调整玻璃模糊度，分别设置模块、按钮和弹窗的透明度。
+
+![自研玻璃材质](https://jidecards.com/assets/jidecards-26.12.17.22-desktop-04-glass.png)
+
+电脑端宣传图，2026-12-18 制作。
+
+### 小艺朗读与 TTS 语音生成
+
+翻面或换卡时自动朗读，制卡时可将文字转成音频。
+
+![小艺朗读与 TTS 语音生成](https://jidecards.com/assets/jidecards-26.12.17.22-desktop-05-xiaoyi-tts.png)
+
+电脑端宣传图，2026-12-18 制作。
+
+### 华为原生笔刷
+
+在支持的设备上直接在卡面书写，双指缩放时笔迹与卡面同步。
+
+![华为原生笔刷](https://jidecards.com/assets/jidecards-26.12.17.22-desktop-06-huawei-brushes.png)
+
+电脑端宣传图，2026-12-18 制作。
+
+### 记得记忆宫殿
+
+关联三维场景中的位置，点开方块查看对应的闪卡。
+
+![记得记忆宫殿](https://jidecards.com/assets/jidecards-26.12.17.22-desktop-07-memory-palace.png)
+
+电脑端宣传图，2026-12-18 制作。
+
+### 同步与备份
+
+用 AnkiWeb 同步卡片和学习进度，将整套卡库备份到华为云空间。
+
+![同步与备份](https://jidecards.com/assets/jidecards-26.12.17.22-desktop-08-sync.png)
+
+电脑端宣传图，2026-12-18 制作。
 
 ## 常见问题
 
@@ -177,7 +413,7 @@
 
 应用免费下载，采用 AGPL-3.0-or-later 许可证。GitHub、Gitee 和 GitCode 都提供项目仓库。
 
-[进阶功能与兼容性](https://jidecards.com/works/jidecards/technical/) · [26.11.15.15 更新说明](https://jidecards.com/releases/)
+[进阶功能与兼容性](https://jidecards.com/works/jidecards/technical/) · [26.12.20.15 更新说明](https://jidecards.com/releases/)
 
 # 进阶功能与兼容性
 
@@ -249,7 +485,7 @@ APKG 用于牌组交换，COLPKG 用于完整集合的备份与恢复。恢复�
 
 例如，从“整理这份 PDF 的知识点”开始，按页读取或 OCR，选择合适的笔记类型，再生成带来源的可编辑卡片草稿；也可以查看复习情况，随后打开统计或牌组选项继续核对。
 
-公开发布的 26.11.15.15 版本配置中，JIDE 入口默认显示。使用 JIDE 需要配置模型服务。使用联网检索时，还需在应用中开启联网并配置搜索凭据。
+JIDE 入口默认显示。使用 JIDE 需要配置模型服务。使用联网检索时，还需在应用中开启联网并配置搜索凭据。
 
 - 功能认知与页面导航：读取当前页面、菜单、设置与已接通状态，开始指定牌组学习，打开带搜索条件的浏览页、统计、设置、提醒、编辑或预览。导航复用应用真实页面。 示例：“开始学习四级词汇这个牌组。”
 - 学习数据与复习负担：按全库或搜索范围读取复习次数、耗时、卡片状态、到期预测与有数据时的 FSRS 记忆率，查看卡片历史和牌组选项。到期预测与每日限额后的可学队列分别解释。 示例：“总结最近七天的复习情况，看看未来两周的到期分布。”
@@ -287,7 +523,7 @@ APKG 用于牌组交换，COLPKG 用于完整集合的备份与恢复。恢复�
 # 鸿蒙 Anki 使用指南：导入牌组、复习与同步
 
 原文：https://jidecards.com/guides/harmonyos-anki/
-作者：可塑性天赋。内容更新：2026-11-14。
+作者：可塑性天赋。内容更新：2026-12-17。
 
 手上有 APKG 文件，可以直接导入牌组。已经在别处用 Anki 复习过，就先备份，再用 AnkiWeb 把学习记录同步到鸿蒙设备。下文也介绍评分、制卡、快捷键和常见故障。菜单名称以你安装的版本为准。
 
@@ -603,7 +839,7 @@ APKG 包含牌组数据，但牌组的实际显示还取决于笔记类型和卡
 - 支持 Anki 就能使用所有桌面插件吗？：不能据此推定。桌面插件、模板脚本和牌组文件属于不同层面的能力。记得闪卡支持的牌组格式与学习能力，不代表能安装或运行所有桌面插件。
 - 鸿蒙背单词用普通卡还是挖空卡？：回忆词义可以用普通卡，回忆例句中的单词可以用挖空，检查拼写可以用输入答案。按照需要训练的能力选择，不必把所有练习塞进同一张卡。
 - 软件支持图片遮挡和数学公式吗？：记得闪卡支持图片遮挡以及卡片中的数学公式。具体资料仍需要可用的原图、模板和媒体，导入后应检查样例显示。
-- JIDE 助手能做什么，是否已经开放？：JIDE 是软件内的全能助手，覆盖功能导航、学习数据、设置、资料阅读与 OCR、制卡改卡、笔记类型及外观、长期偏好、本地计算和公开检索。当前源码默认开放入口，使用前需配置模型服务。联网工具另有开关和搜索凭据。具体能力以当前应用和发布说明为准。
+- JIDE 助手能做什么，是否已经开放？：JIDE 是软件内的全能助手，覆盖功能导航、学习数据、设置、资料阅读与 OCR、制卡改卡、笔记类型及外观、长期偏好、本地计算和公开检索。当前源码默认隐藏入口，启用后需配置模型服务。联网工具另有开关和搜索凭据。具体能力以当前应用和发布说明为准。
 - 只有鸿蒙手机能用吗？：项目面向 HarmonyOS NEXT，具体手机、平板或电脑能否安装及使用哪种版本，以华为应用市场的设备适配信息为准，不从源码支持推定某台设备一定可安装。
 - 设备直连可以同步哪些内容？：实验性设备直连分别提供同源卡库的学习记录合并，以及整套卡库与媒体同步，均需双方独立授权。来源或结构不兼容时，接收设备须确认替换并先备份；保留 AnkiWeb，真实两机与账号行为仍待设备验收。
 
@@ -634,19 +870,19 @@ APKG 包含牌组数据，但牌组的实际显示还取决于笔记类型和卡
 
 项目优先服务 Agent 开发。编程 Agent 和开发者可以从项目索引找到代码入口，再按模块查看构建和验证要求。
 
-- 华为应用市场正式版：26.11.15.15（已上架）
+- 最新版本 26.12.20.15
 - 平台：HarmonyOS NEXT
 - 许可证：AGPL-3.0-or-later
 - 作者：[可塑性天赋](https://jidecards.com/about/)
 - 下载：[华为应用市场](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 - 源码：[GitHub](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos) · [Gitee](https://gitee.com/wuweiyouzuoju/jidecards-anki-harmonyos) · [GitCode](https://gitcode.com/wuweiyouzuoju/jidecards-anki-harmonyos)
-- 更新日期：2026-11-14
+- 更新日期：2026-12-17
 
 记得闪卡是使用 Anki Core 的独立开源项目。
 
 [独立开发声明](https://jidecards.com/about/independent-development/)
 
-当前仓库版本：26.11.22.19（构建编号 3159）。
+最新版本 26.12.20.15（构建编号 3173）。
 
 [签名 HAP 开发包](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/releases/download/v26.11.09.9/jidecards-v26.11.09.9-signed.hap) · [SHA-256 校验](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/releases/download/v26.11.09.9/SHA256SUMS.txt) · [构建记录](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/releases/tag/v26.11.09.9)。
 
@@ -664,7 +900,7 @@ APKG 包含牌组数据，但牌组的实际显示还取决于笔记类型和卡
 - [功能状态与兼容边界](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/blob/main/docs/FEATURE_STATUS.md)
 - [JIDE 实现与验证](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/blob/main/docs/development/agent.md)
 
-公开发布的 26.11.15.15 版本配置中，JIDE 入口默认显示。使用 JIDE 需要配置模型服务。使用联网检索时，还需在应用中开启联网并配置搜索凭据。
+JIDE 入口默认显示。使用 JIDE 需要配置模型服务。使用联网检索时，还需在应用中开启联网并配置搜索凭据。
 
 [该版本入口配置](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/blob/v26.11.15.15/entry/src/main/ets/entryability/EntryAbility.ets)
 
@@ -679,28 +915,29 @@ APKG 包含牌组数据，但牌组的实际显示还取决于笔记类型和卡
 - [网站地图](https://jidecards.com/sitemap.xml)
 - [版本更新订阅](https://jidecards.com/releases.xml)
 
-# 记得闪卡 26.11.15.15 更新说明
+# 记得闪卡 26.12.20.15 更新说明
 
 原文：https://jidecards.com/releases/
-更新日期：2026-11-14。
+更新日期：2026-12-19。
 
-横屏主页新增侧边栏，卡库可手动同步到华为云空间。添加卡片时也能直接打开白板。
+小艺朗读新增「翻页自动朗读」，开启后，每次翻面或切换卡片都会自动朗读当前面的内容。
 
-1. 横屏大窗口可以换成侧边栏主页。打开「设置 → 常规 → 横屏大屏主页」，即可把搜索、浏览、同步和新建移到侧边。
-2. 可以手动把卡库同步到华为云空间，也可以查看其他设备的备份。请在各设备登录同一华为账号，并在系统云空间开启记得闪卡的同步。
-3. 文字、模块、按钮和弹窗的颜色与边框可以分别设置，修改后会自动保存。色环与色块拉开了距离，选色时更容易点准。
-4. 添加卡片时可以直接打开白板书画。编辑工具区收紧了间距，也调整了图片操作和输入框的位置。
-5. 重新整理了大屏设置目录和统计页的牌组筛选区域，调整了新增卡片时固定字段的图钉样式。
-6. 调整了菜单、弹窗和玻璃材质，修复部分弹窗被遮罩盖住、内容无法显示的问题。
-7. 修复打开牌组卡片预览，以及添加或编辑卡片时使用富文本输入可能导致的闪退。
+1. 小艺朗读新增「翻页自动朗读」，开启后，每次翻面或切换卡片都会自动朗读当前面的内容。
+2. 修复查看答案后切换应用，再次返回时卡片回到正面的问题。离开期间的时间不计入作答用时。
+3. 优化草稿预览，点击卡片即可查看答案，左右滑动可切换正反面。
+4. 新用户默认使用传统浏览模式，已有用户的浏览偏好保持不变。
+5. 优化玻璃材质的光影、色彩和按钮按压反馈。
+6. 改进菜单、弹窗的展开动画与滑动流畅度。
+7. 优化首页统计卡片的分页指示点，使其跟随滑动同步变化。
+8. 改善部分界面在不同主题色及平板设备上的显示效果。
 
-- 华为应用市场正式版：26.11.15.15（已上架）
+- 最新版本 26.12.20.15
 - 平台：HarmonyOS NEXT
 - 许可证：AGPL-3.0-or-later
 - 作者：[可塑性天赋](https://jidecards.com/about/)
 - 下载：[华为应用市场](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 - 源码：[GitHub](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos) · [Gitee](https://gitee.com/wuweiyouzuoju/jidecards-anki-harmonyos) · [GitCode](https://gitcode.com/wuweiyouzuoju/jidecards-anki-harmonyos)
-- 更新日期：2026-11-14
+- 更新日期：2026-12-17
 
 记得闪卡是使用 Anki Core 的独立开源项目。
 
@@ -710,13 +947,13 @@ APKG 包含牌组数据，但牌组的实际显示还取决于笔记类型和卡
 
 可塑性天赋，记得闪卡独立开发者。
 
-- 华为应用市场正式版：26.11.15.15（已上架）
+- 最新版本 26.12.20.15
 - 平台：HarmonyOS NEXT
 - 许可证：AGPL-3.0-or-later
 - 作者：[可塑性天赋](https://jidecards.com/about/)
 - 下载：[华为应用市场](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 - 源码：[GitHub](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos) · [Gitee](https://gitee.com/wuweiyouzuoju/jidecards-anki-harmonyos) · [GitCode](https://gitcode.com/wuweiyouzuoju/jidecards-anki-harmonyos)
-- 更新日期：2026-11-14
+- 更新日期：2026-12-17
 
 记得闪卡是使用 Anki Core 的独立开源项目。
 

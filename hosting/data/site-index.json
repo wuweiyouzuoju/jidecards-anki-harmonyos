@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-17",
   "origin": "https://jidecards.com",
-  "sourceVersion": "26.11.22.19",
-  "sourceVersionCode": 3159,
+  "sourceVersion": "26.12.20.15",
+  "sourceVersionCode": 3173,
   "marketplace": {
-    "version": "26.11.15.15",
     "status": "published",
     "url": "https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare"
   },
@@ -16,13 +15,67 @@
   "releaseFeed": "https://jidecards.com/releases.xml",
   "pages": [
     {
+      "path": "/guides/anki-core-vs-wrapper/",
+      "title": "Anki 内核与 APKG 兼容层有什么区别？",
+      "description": "导入牌组后，先检查模板，再看复习记录。能打开 .apkg 文件，只说明应用能读取这个包。卡片怎么显示、下次何时复习，还取决于渲染和调度方式。",
+      "markdown": "/content/anki-core-vs-wrapper.md",
+      "url": "https://jidecards.com/guides/anki-core-vs-wrapper/",
+      "markdownUrl": "https://jidecards.com/content/anki-core-vs-wrapper.md",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "path": "/download/",
+      "title": "下载记得闪卡 JideCards",
+      "description": "HarmonyOS 版现已可用。iOS、iPadOS 和 Android 版预计于 2027 年 1 月 15 日前推出。",
+      "markdown": "/content/download.md",
+      "url": "https://jidecards.com/download/",
+      "markdownUrl": "https://jidecards.com/content/download.md",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "path": "/features/bi-directional-links/",
+      "title": "用双向链接对照容易混淆的卡片",
+      "description": "从“均值”链接到“中位数”，再打开“中位数”，就能看到哪些笔记引用了它。复习时可以来回对照两张卡。",
+      "markdown": "/content/bi-directional-links.md",
+      "url": "https://jidecards.com/features/bi-directional-links/",
+      "markdownUrl": "https://jidecards.com/content/bi-directional-links.md",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "path": "/ecosystem/memory-palace/",
+      "title": "把闪卡放进 3D 记忆宫殿",
+      "description": "用一条熟悉的路线记住答题顺序，再用闪卡单独抽查每一步。忘了某一段时，可以回到对应的位置找线索。",
+      "markdown": "/content/memory-palace.md",
+      "url": "https://jidecards.com/ecosystem/memory-palace/",
+      "markdownUrl": "https://jidecards.com/content/memory-palace.md",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "path": "/features/jide-ai-and-native/",
+      "title": "用 JIDE 查关联，用小艺听写，在平板上演算",
+      "description": "在鸿蒙设备上复习时，可以请 JIDE 找相关笔记，用小艺朗读例句，或打开手写白板推导公式。",
+      "markdown": "/content/jide-ai-and-native.md",
+      "url": "https://jidecards.com/features/jide-ai-and-native/",
+      "markdownUrl": "https://jidecards.com/content/jide-ai-and-native.md",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "path": "/use-cases/",
+      "title": "用闪卡备考考研、考公、法考、医考和外语",
+      "description": "从今天做错的一道题开始。把错因写成一个能独立回答的问题，第二天先做到期卡，再决定要不要加新卡。",
+      "markdown": "/content/use-cases.md",
+      "url": "https://jidecards.com/use-cases/",
+      "markdownUrl": "https://jidecards.com/content/use-cases.md",
+      "updatedAt": "2026-12-17"
+    },
+    {
       "path": "/",
       "title": "记得闪卡 JideCards",
       "description": "记得闪卡是面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，适配鸿蒙手机、平板和电脑。可以自己做卡，也可以导入已有的 APKG 牌组。每次先回想答案，再翻卡评分，FSRS 按你的回忆情况安排下次复习。换设备时，用 AnkiWeb 同步卡片和学习进度。",
       "markdown": "/content/home.md",
       "url": "https://jidecards.com/",
       "markdownUrl": "https://jidecards.com/content/home.md",
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-17"
     },
     {
       "path": "/works/jidecards/",
@@ -31,7 +84,7 @@
       "markdown": "/content/product.md",
       "url": "https://jidecards.com/works/jidecards/",
       "markdownUrl": "https://jidecards.com/content/product.md",
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-17"
     },
     {
       "path": "/works/jidecards/technical/",
@@ -40,7 +93,7 @@
       "markdown": "/content/technical.md",
       "url": "https://jidecards.com/works/jidecards/technical/",
       "markdownUrl": "https://jidecards.com/content/technical.md",
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-17"
     },
     {
       "path": "/about/independent-development/",
@@ -49,25 +102,25 @@
       "markdown": "/content/independent-development.md",
       "url": "https://jidecards.com/about/independent-development/",
       "markdownUrl": "https://jidecards.com/content/independent-development.md",
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-17"
     },
     {
       "path": "/guides/harmonyos-anki/",
       "title": "鸿蒙 Anki 使用指南：导入牌组、复习与同步",
       "description": "在 HarmonyOS NEXT 安装记得闪卡，导入 APKG 牌组、设置 FSRS 复习，用 AnkiWeb 同步学习记录，并备份卡库。",
       "markdown": "/content/harmonyos-anki-guide.md",
-      "updatedAt": "2026-11-14",
+      "updatedAt": "2026-12-17",
       "url": "https://jidecards.com/guides/harmonyos-anki/",
       "markdownUrl": "https://jidecards.com/content/harmonyos-anki-guide.md"
     },
     {
       "path": "/releases/",
-      "title": "26.11.15.15 更新说明",
-      "description": "横屏主页新增侧边栏，卡库可手动同步到华为云空间。添加卡片时也能直接打开白板。",
+      "title": "26.12.20.15 更新说明",
+      "description": "小艺朗读新增「翻页自动朗读」，开启后，每次翻面或切换卡片都会自动朗读当前面的内容。",
       "markdown": "/content/releases.md",
       "url": "https://jidecards.com/releases/",
       "markdownUrl": "https://jidecards.com/content/releases.md",
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-17"
     },
     {
       "path": "/developers/",
@@ -76,7 +129,7 @@
       "markdown": "/content/developers.md",
       "url": "https://jidecards.com/developers/",
       "markdownUrl": "https://jidecards.com/content/developers.md",
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-17"
     },
     {
       "path": "/about/",
@@ -85,7 +138,7 @@
       "markdown": "/content/about.md",
       "url": "https://jidecards.com/about/",
       "markdownUrl": "https://jidecards.com/content/about.md",
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-17"
     }
   ]
 }

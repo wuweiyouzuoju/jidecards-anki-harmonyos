@@ -5,7 +5,7 @@
 <p align="center">
 
 [![CI](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml)
-[![Source 26.11.22.19](https://img.shields.io/badge/source-26.11.22.19-6750a4.svg)](AppScope/app.json5)
+[![Source 26.12.20.15](https://img.shields.io/badge/source-26.12.20.15-6750a4.svg)](AppScope/app.json5)
 [![HarmonyOS NEXT](https://img.shields.io/badge/platform-HarmonyOS%20NEXT-0a59f7.svg)](https://www.harmonyos.com/)
 [![AppGallery](https://img.shields.io/badge/AppGallery-Download-0a59f7.svg)](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue.svg)](LICENSE)
@@ -15,17 +15,22 @@
 <p align="center">
   <a href="https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare">华为应用市场下载</a> ·
   <a href="https://jidecards.com/">官网</a> ·
-  <a href="https://jidecards.com/guides/harmonyos-anki/">鸿蒙 Anki 使用指南</a> ·
+  <a href="https://jidecards.com/download/">各平台下载</a> ·
+  <a href="https://jidecards.com/guides/harmonyos-anki/">使用指南</a> ·
+  <a href="https://jidecards.com/guides/anki-core-vs-wrapper/">Anki 内核与 FSRS</a> ·
   <a href="docs/README.md">开发文档</a> ·
   <a href="CHANGELOG.md">更新记录</a> ·
   <a href="https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/issues">问题反馈</a>
 </p>
 
-<p align="center"><img src="docs/assets/promo/phone/00-overview.png" alt="记得闪卡手机端十张功能总览" width="760"></p>
+<p align="center"><img src="hosting/assets/jidecards-26.12.17.22-desktop-01-jidecards.png" alt="记得闪卡桌面端主界面" width="760"></p>
 
-记得闪卡用原生 ArkTS/ArkUI 构建界面，集合、模板渲染、调度和同步复用锁定版本的 Anki Rust Core。导入 `.apkg` 牌组后即可离线复习、编辑卡片和查看统计，并可通过 AnkiWeb、华为云空间或设备直连在多台设备之间保留学习进度。
+记得闪卡是面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，适配鸿蒙手机、平板和电脑。界面由原生 ArkTS/ArkUI 构建，集合、模板渲染、调度和同步复用锁定版本的 Anki Rust Core。支持 **FSRS 6 记忆算法**、**双向链接与立体关联**、**自研玻璃材质**、**小艺朗读与翻页自动朗读**、**华为原生笔刷**、**记得记忆宫殿**，以及 AnkiWeb、华为云空间与设备直连同步。
 
-**当前源码版本：26.11.22.19（versionCode 3159）** · [本次更新说明](docs/releases/26.11.22.19.md)
+**当前源码版本：26.12.20.15（versionCode 3173）** · [26.12.20.15 更新说明](docs/releases/26.12.20.15.md)
+
+- **26.12.20.15 更新**：小艺朗读新增「翻页自动朗读」，开启后每次翻面或切换卡片都会自动朗读当前面内容。
+- **跨平台计划**：HarmonyOS 版现已可用；iOS、iPadOS 和 Android 版预计于 2027 年 1 月 15 日前推出，详见 [各平台下载](https://jidecards.com/download/)。
 
 仓库版本号只以 [AppScope/app.json5](AppScope/app.json5) 为准；应用市场实际上架的版本以 AppGallery 页面为准，README 不另行维护商店版本号。
 
@@ -34,6 +39,7 @@
 ## 目录
 
 - [应用截图](#应用截图)
+- [官网专题](#官网专题)
 - [功能一览](#功能一览)
 - [安装](#安装)
 - [数据与隐私](#数据与隐私)
@@ -46,39 +52,47 @@
 
 ## 应用截图
 
-以下为手机端界面，画面来自实际运行截图，只做缩放和标注，不重绘界面。
+以下为手机端最新宣传图（26.12.17.22 版），画面来自实际运行界面。
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="docs/assets/promo/phone/01-personal-library.png" alt="你的个人知识卡库" width="300"><br><sub><b>01</b> 你的个人知识卡库</sub></td>
-    <td align="center" width="50%"><img src="docs/assets/promo/phone/02-decks-and-sources.png" alt="牌组与资料获取" width="300"><br><sub><b>02</b> 牌组与资料获取</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-01-jidecards.png" alt="鸿蒙原生，完整 Anki 内核" width="280"><br><sub><b>01</b> 鸿蒙原生，完整 Anki 内核</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-02-fsrs6.png" alt="FSRS 6 记忆算法" width="280"><br><sub><b>02</b> FSRS 6 记忆算法</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/assets/promo/phone/03-multi-subject.png" alt="多学科学习" width="300"><br><sub><b>03</b> 多学科学习</sub></td>
-    <td align="center"><img src="docs/assets/promo/phone/04-spaced-review.png" alt="自动安排复习间隔" width="300"><br><sub><b>04</b> 自动安排复习间隔</sub></td>
+    <td align="center"><img src="hosting/assets/jidecards-26.12.17.22-phone-03-note-links.png" alt="双向链接与立体关联" width="280"><br><sub><b>03</b> 双向链接与立体关联</sub></td>
+    <td align="center"><img src="hosting/assets/jidecards-26.12.17.22-phone-04-glass.png" alt="自研玻璃材质" width="280"><br><sub><b>04</b> 自研玻璃材质</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/assets/promo/phone/05-study-modes.png" alt="多种学习方式" width="300"><br><sub><b>05</b> 多种学习方式</sub></td>
-    <td align="center"><img src="docs/assets/promo/phone/06-card-editing.png" alt="制卡编辑与预览" width="300"><br><sub><b>06</b> 制卡编辑与预览</sub></td>
+    <td align="center"><img src="hosting/assets/jidecards-26.12.17.22-phone-05-xiaoyi-tts.png" alt="小艺朗读与 TTS 语音生成" width="280"><br><sub><b>05</b> 小艺朗读与 TTS 语音生成</sub></td>
+    <td align="center"><img src="hosting/assets/jidecards-26.12.17.22-phone-06-huawei-brushes.png" alt="华为原生笔刷" width="280"><br><sub><b>06</b> 华为原生笔刷</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/assets/promo/phone/07-search-and-browse.png" alt="检索与卡库管理" width="300"><br><sub><b>07</b> 检索与卡库管理</sub></td>
-    <td align="center"><img src="docs/assets/promo/phone/08-stats-and-reminders.png" alt="学习统计与提醒" width="300"><br><sub><b>08</b> 学习统计与提醒</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/assets/promo/phone/09-sync-and-backup.png" alt="同步与独立备份" width="300"><br><sub><b>09</b> 同步与独立备份</sub></td>
-    <td align="center"><img src="docs/assets/promo/phone/10-multi-device.png" alt="鸿蒙多端布局" width="300"><br><sub><b>10</b> 鸿蒙多端布局</sub></td>
+    <td align="center"><img src="hosting/assets/jidecards-26.12.17.22-phone-07-memory-palace.png" alt="记得记忆宫殿" width="280"><br><sub><b>07</b> 记得记忆宫殿</sub></td>
+    <td align="center"><img src="hosting/assets/jidecards-26.12.17.22-phone-08-sync.png" alt="同步与备份" width="280"><br><sub><b>08</b> 同步与备份</sub></td>
   </tr>
 </table>
 
-平板端与电脑端同主题、同序号的宣传图分别位于 [docs/assets/promo/tablet/](docs/assets/promo/tablet/) 和 [docs/assets/promo/desktop/](docs/assets/promo/desktop/)，尺寸与制作约束见[宣传图说明](docs/assets/promo/README.md)。
+平板端与电脑端同主题的宣传图位于 [hosting/assets/](hosting/assets/)（`jidecards-26.12.17.22-tablet-*.png` 与 `jidecards-26.12.17.22-desktop-*.png`），也可直接浏览 [官网功能与截图](https://jidecards.com/works/jidecards/)。
+
+## 官网专题
+
+- [Anki 内核与 FSRS](https://jidecards.com/guides/anki-core-vs-wrapper/) — 为什么复用 Anki Core 与 FSRS 6
+- [双向链接与立体关联](https://jidecards.com/features/bi-directional-links/) — 例题与公式双向跳转
+- [记得记忆宫殿（3D 场景）](https://jidecards.com/ecosystem/memory-palace/) — 关联三维场景位置查看闪卡
+- [JIDE、朗读与手写](https://jidecards.com/features/jide-ai-and-native/) — 原生能力与 AI 助手边界
+- [备考方法与使用场景](https://jidecards.com/use-cases/) — 考研、词汇、古诗、医学等场景
+- [各平台下载](https://jidecards.com/download/) — 鸿蒙版及跨平台计划
 
 ## 功能一览
 
 | 领域 | 主要能力 |
 | --- | --- |
-| 复习与调度 | Anki 26.05 Core 调度、FSRS 与参数优化、四档或双按钮评分、撤销重做、埋藏与暂停 |
-| 卡片呈现 | 问答、完形填空、拼写输入、图片遮罩；图片、音频、MathJax、mhchem、MathML 与 TTS |
+| 复习与调度 | Anki 26.05 Core 调度、FSRS 6 与参数优化、四档或双按钮评分、撤销重做、埋藏与暂停 |
+| 卡片呈现 | 问答、完形填空、拼写输入、图片遮罩；图片、音频、MathJax、mhchem、MathML |
+| 朗读与手写 | 小艺朗读与翻页自动朗读、制卡 TTS 语音生成、华为原生笔刷卡面书写与缩放同步 |
+| 关联与生态 | 笔记双向链接与引用预览、记得记忆宫殿三维关联、Anki 电脑端配套插件 |
+| 视觉与材质 | 自研玻璃材质与扁平材质、独立模块/按钮/弹窗透明度、七套主题、自定义色与壁纸 |
 | 牌组与浏览 | 层级牌组、Cards/Notes 浏览、Anki 搜索语法、传统多列表格、批量编辑、查找替换 |
 | 同步与备份 | AnkiWeb 与自定义服务器、华为云空间整库备份、设备直连（实验）、自动历史备份 |
 | 导入导出 | `.apkg` / `.colpkg`、CSV / TSV / TXT、系统文件打开入口、文本导出 |
@@ -134,7 +148,7 @@ JIDE 是统一的自然语言对话入口，也可以从牌组、浏览或学习
 
 卡库修改先生成可编辑草稿，列出字段、标签、目标和影响范围，确认后才写入；删除、类型迁移、共享模板等高风险操作需二次确认，执行前重新检查数据基线。
 
-**AI 会话、制卡、改卡及设置入口默认隐藏。** 实验版设置中的开发者调试入口可在本机解锁，启动时读取已保存状态并统一发布 AppStorage 开关；联网工具默认关闭，部分能力还需配置对应模型服务。详见[应用内 Agent 说明](docs/development/agent.md)和[外部 Agent 本地 MCP](docs/development/external-agent.md)。
+**AI 会话、制卡、改卡及设置入口默认隐藏。** 可通过实验版开发者调试或远程权益开放，启动时恢复已保存的状态。登录华为账号后，在 AI 设置中配置自己的模型 API Key。联网默认自动，保留已保存的关闭选择。搜索服务需要可用密钥，未配置时仍可使用普通对话。详见[应用内 Agent 说明](docs/development/agent.md)和[外部 Agent 本地 MCP](docs/development/external-agent.md)。
 
 ## 安装
 
@@ -171,7 +185,7 @@ JIDE 是统一的自然语言对话入口，也可以从牌组、浏览或学习
 | HarmonyOS SDK | 26.0.0.105，最低兼容 API 21，目标 SDK 26.0.0 |
 | Node.js | 24.x（与 CI 一致） |
 | Rust | 1.92.0，见 [rust-toolchain.toml](rust-toolchain.toml) |
-| 其他 | `protoc`；主机测试需要 Visual Studio/MSVC，或 `cargo-zigbuild` 加 `zig` |
+| 其他 | `protoc`。Windows 原生主机测试需要 Visual Studio/MSVC，或 `cargo-zigbuild` 加 `zig` |
 
 ### 1. 获取源码与 Anki Core
 
@@ -191,15 +205,7 @@ git -C third_party/anki submodule update --init --depth 1 -- ftl/core-repo ftl/q
 
 ### 2. 准备公共 HAR 和签名
 
-在闪卡仓库根目录运行以下命令，从公开源码构建所需的基础库 HAR。需要 Node.js 24+ 和 DevEco Studio。
-
-```bash
-git clone https://github.com/wuweiyouzuoju/jide-foundation.git "../记得系列基础"
-git -C "../记得系列基础" checkout --detach a265b67bf0bbb86f824b2409e4b02053da48120b
-(cd "../记得系列基础" && npm run build:harmony)
-```
-
-构建生成 `../记得系列基础/.local/packages/jide_foundation.har`。闪卡的[模块依赖配置](entry/oh-package.json5)从该位置读取 HAR，随后可继续执行下方的 `ohpm install`。
+将「记得系列基础」源码放在本仓库的同级目录，目录名为 `记得系列基础`。在基础库执行 `npm run build:harmony`，或从维护者取得与当前源码匹配的 `jide_foundation.har`，放到基础库的 `.local/packages/`。闪卡从 [模块依赖配置](entry/oh-package.json5) 引用该 HAR，从新检出开始时需先准备它，再执行 `ohpm install`。
 
 公共 [build-profile.json5](build-profile.json5) 不保存个人签名材料。复制 [config/signing.example.json](config/signing.example.json) 为 `.local/signing.json` 并填入本机签名，或用环境变量 `JIDECARDS_SIGNING_CONFIG` 指向外部 JSON。覆盖安装必须沿用原签名身份，详见[签名文档](docs/development/signing.md)。
 
@@ -213,12 +219,12 @@ npm run build:app   # 构建 HAP
 npm test            # Node 契约与单元测试
 ```
 
-日常修改按[分级验证](docs/development/verification.md#按变更路径选择验证)只运行受影响的检查；完整验收入口：
+日常修改先看[任务入口](PROJECT_CONTEXT.md)和[分级验证](docs/development/verification.md#按变更路径选择验证)。按实际范围选一项，完整验证包含仓库检查。
 
 ```bash
-npm run verify -- repo     # 可移植仓库与文档门禁
-npm run verify -- native   # Rust 主机测试与原生门禁
-npm run verify             # 完整测试、双架构构建与签名 HAP
+npm run verify -- repo     # 跨平台，全部 Node 回归
+npm run verify -- native   # 仅 Windows DevEco 主机，含仓库、原生与协议验证
+npm run verify             # 仅 Windows DevEco 主机，另加双架构与签名 HAP
 ```
 
 设备验收只能用 `hdc -t <connect-key> install -r <signed-hap>` 覆盖安装，不要卸载应用或清除用户数据。Mac 环境与干净检出记录见 [Mac 构建](docs/development/mac-build.md)。
@@ -240,7 +246,7 @@ ArkUI 页面 / 组件          entry/src/main/ets/pages、components
 | 代码规范 | DevEco Code Linter（`@performance`、`@typescript-eslint` 推荐规则集），通过 `npm run lint:arkts` 复核，配置见 [code-linter.json5](code-linter.json5)，结果与规则调整依据见[代码检查记录](docs/quality/code-linter.md) |
 | 编码约定 | [编码规范](docs/development/coding-standards.md)：分层、命名、ArkTS 约束、资源、统一日志、注释与测试 |
 | 分层与依赖 | [architecture-boundaries 测试](tools/tests/architecture-boundaries.test.mjs)：导入可解析、无循环依赖、下层不依赖 UI、纯模型隔离平台能力 |
-| 自动化测试 | `npm test` 约 4000 个用例，覆盖调度、同步、导入、浏览、学习和 JIDE；Rust 侧另有 FFI 单元测试和真实 Anki Core 集成测试 |
+| 自动化测试 | `npm test -- --list` 列出领域，`npm test` 自动发现用例，覆盖调度、同步、导入、浏览、学习和 JIDE；Rust 侧另有 FFI 单元测试和真实 Anki Core 集成测试 |
 | 持续集成 | [CI](.github/workflows/ci.yml)：仓库测试、源码导出校验、浏览器卡片渲染、`cargo fmt` / `clippy -D warnings`、RPC 协议指纹 |
 | 文档契约 | 文档中的版本、SDK、锁定提交和发布开关由测试与源码配置比对，相对链接和章节锚点自动校验 |
 
