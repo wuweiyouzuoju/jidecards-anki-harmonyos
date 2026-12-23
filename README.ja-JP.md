@@ -24,7 +24,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.en-GB.md">English (UK)</a> · <a href="README.en-US.md">English (US)</a> · <a href="README.it-IT.md">Italiano</a> · <strong>日本語</strong> · <a href="README.vi-VN.md">Tiếng Việt</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a></p>
 
-<p align="center"><img src="hosting/assets/jidecards-26.12.17.22-desktop-01-jidecards.png" alt="JideCards" width="760"></p>
+<p align="center"><img src="hosting/assets/promo/ja-JP/desktop-01-jidecards.png" alt="JideCards" width="760"></p>
 
 JideCards はネイティブ ArkTS/ArkUI で UI を構築し、保存・テンプレート描画・スケジューリング・同期には固定バージョンの Anki Rust Core を採用しています。FSRS 6、双方向リンク、独自ガラスマテリアル、小芸読み上げ（めくり時自動読み上げ）、Huawei ネイティブブラシ、3D 記憶の宮殿、AnkiWeb / Huawei Cloud / LAN 直接同期に対応。
 
@@ -39,20 +39,20 @@ JideCards はネイティブ ArkTS/ArkUI で UI を構築し、保存・テン�
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-01-jidecards.png" alt="HarmonyOS ネイティブ・完全な Anki コア" width="280"><br><sub><b>01</b> HarmonyOS ネイティブ・完全な Anki コア</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-02-fsrs6.png" alt="FSRS 6 記憶アルゴリズム" width="280"><br><sub><b>02</b> FSRS 6 記憶アルゴリズム</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ja-JP/01-jidecards.png" alt="HarmonyOS ネイティブ・完全な Anki コア" width="280"><br><sub><b>01</b> HarmonyOS ネイティブ・完全な Anki コア</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ja-JP/02-fsrs6.png" alt="FSRS 6 記憶アルゴリズム" width="280"><br><sub><b>02</b> FSRS 6 記憶アルゴリズム</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-03-note-links.png" alt="双方向リンク" width="280"><br><sub><b>03</b> 双方向リンク</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-04-glass.png" alt="独自ガラスマテリアル" width="280"><br><sub><b>04</b> 独自ガラスマテリアル</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ja-JP/03-note-links.png" alt="双方向リンク" width="280"><br><sub><b>03</b> 双方向リンク</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ja-JP/04-glass.png" alt="独自ガラスマテリアル" width="280"><br><sub><b>04</b> 独自ガラスマテリアル</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-05-xiaoyi-tts.png" alt="小芸読み上げ＆TTS 音声生成" width="280"><br><sub><b>05</b> 小芸読み上げ＆TTS 音声生成</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-06-huawei-brushes.png" alt="Huawei ネイティブブラシ" width="280"><br><sub><b>06</b> Huawei ネイティブブラシ</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ja-JP/05-xiaoyi-tts.png" alt="小芸読み上げ＆TTS 音声生成" width="280"><br><sub><b>05</b> 小芸読み上げ＆TTS 音声生成</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ja-JP/06-huawei-brushes.png" alt="Huawei ネイティブブラシ" width="280"><br><sub><b>06</b> Huawei ネイティブブラシ</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-07-memory-palace.png" alt="記憶の宮殿（3D）" width="280"><br><sub><b>07</b> 記憶の宮殿（3D）</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-08-sync.png" alt="同期とバックアップ" width="280"><br><sub><b>08</b> 同期とバックアップ</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ja-JP/07-memory-palace.png" alt="記憶の宮殿（3D）" width="280"><br><sub><b>07</b> 記憶の宮殿（3D）</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ja-JP/08-sync.png" alt="同期とバックアップ" width="280"><br><sub><b>08</b> 同期とバックアップ</sub></td>
   </tr>
 </table>
 

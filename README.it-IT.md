@@ -24,7 +24,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.en-GB.md">English (UK)</a> · <a href="README.en-US.md">English (US)</a> · <strong>Italiano</strong> · <a href="README.ja-JP.md">日本語</a> · <a href="README.vi-VN.md">Tiếng Việt</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a></p>
 
-<p align="center"><img src="hosting/assets/jidecards-26.12.17.22-desktop-01-jidecards.png" alt="JideCards" width="760"></p>
+<p align="center"><img src="hosting/assets/promo/it-IT/desktop-01-jidecards.png" alt="JideCards" width="760"></p>
 
 JideCards unisce un’interfaccia nativa ArkTS/ArkUI al core Rust di Anki per archiviazione, template, pianificazione e sincronizzazione. Include FSRS 6, collegamenti bidirezionali, materiale vetro personalizzato, lettura Xiaoyi automatica al giro della carta, pennelli nativi Huawei, Palazzo della memoria 3D e sync AnkiWeb, Huawei Cloud o LAN.
 
@@ -39,20 +39,20 @@ JideCards unisce un’interfaccia nativa ArkTS/ArkUI al core Rust di Anki per ar
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-01-jidecards.png" alt="HarmonyOS nativo, core Anki completo" width="280"><br><sub><b>01</b> HarmonyOS nativo, core Anki completo</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-02-fsrs6.png" alt="Algoritmo FSRS 6" width="280"><br><sub><b>02</b> Algoritmo FSRS 6</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/it-IT/01-jidecards.png" alt="HarmonyOS nativo, core Anki completo" width="280"><br><sub><b>01</b> HarmonyOS nativo, core Anki completo</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/it-IT/02-fsrs6.png" alt="Algoritmo FSRS 6" width="280"><br><sub><b>02</b> Algoritmo FSRS 6</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-03-note-links.png" alt="Collegamenti bidirezionali" width="280"><br><sub><b>03</b> Collegamenti bidirezionali</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-04-glass.png" alt="Materiale vetro personalizzato" width="280"><br><sub><b>04</b> Materiale vetro personalizzato</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/it-IT/03-note-links.png" alt="Collegamenti bidirezionali" width="280"><br><sub><b>03</b> Collegamenti bidirezionali</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/it-IT/04-glass.png" alt="Materiale vetro personalizzato" width="280"><br><sub><b>04</b> Materiale vetro personalizzato</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-05-xiaoyi-tts.png" alt="Lettura Xiaoyi & TTS" width="280"><br><sub><b>05</b> Lettura Xiaoyi & TTS</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-06-huawei-brushes.png" alt="Pennelli nativi Huawei" width="280"><br><sub><b>06</b> Pennelli nativi Huawei</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/it-IT/05-xiaoyi-tts.png" alt="Lettura Xiaoyi & TTS" width="280"><br><sub><b>05</b> Lettura Xiaoyi & TTS</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/it-IT/06-huawei-brushes.png" alt="Pennelli nativi Huawei" width="280"><br><sub><b>06</b> Pennelli nativi Huawei</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-07-memory-palace.png" alt="Palazzo della memoria 3D" width="280"><br><sub><b>07</b> Palazzo della memoria 3D</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-08-sync.png" alt="Sincronizzazione e backup" width="280"><br><sub><b>08</b> Sincronizzazione e backup</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/it-IT/07-memory-palace.png" alt="Palazzo della memoria 3D" width="280"><br><sub><b>07</b> Palazzo della memoria 3D</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/it-IT/08-sync.png" alt="Sincronizzazione e backup" width="280"><br><sub><b>08</b> Sincronizzazione e backup</sub></td>
   </tr>
 </table>
 

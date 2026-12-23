@@ -24,7 +24,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <strong>繁體中文（台灣）</strong> · <a href="README.en-GB.md">English (UK)</a> · <a href="README.en-US.md">English (US)</a> · <a href="README.it-IT.md">Italiano</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.vi-VN.md">Tiếng Việt</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a></p>
 
-<p align="center"><img src="hosting/assets/jidecards-26.12.17.22-desktop-01-jidecards.png" alt="JideCards" width="760"></p>
+<p align="center"><img src="hosting/assets/promo/zh-TW/desktop-01-jidecards.png" alt="JideCards" width="760"></p>
 
 記得閃卡以原生 ArkTS/ArkUI 建構介面，集合、模板算繪、排程與同步複用鎖定版本的 Anki Rust Core。支援 FSRS 6 記憶演算法、雙向連結與立體關聯、自研玻璃材質、小藝朗讀與翻頁自動朗讀、華為原生筆刷、記得記憶宮殿，以及 AnkiWeb、華為雲空間與裝置直連同步。
 
@@ -39,20 +39,20 @@
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-01-jidecards.png" alt="鴻蒙原生，完整 Anki 核心" width="280"><br><sub><b>01</b> 鴻蒙原生，完整 Anki 核心</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-02-fsrs6.png" alt="FSRS 6 記憶演算法" width="280"><br><sub><b>02</b> FSRS 6 記憶演算法</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/zh-TW/01-jidecards.png" alt="鴻蒙原生，完整 Anki 核心" width="280"><br><sub><b>01</b> 鴻蒙原生，完整 Anki 核心</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/zh-TW/02-fsrs6.png" alt="FSRS 6 記憶演算法" width="280"><br><sub><b>02</b> FSRS 6 記憶演算法</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-03-note-links.png" alt="雙向連結與立體關聯" width="280"><br><sub><b>03</b> 雙向連結與立體關聯</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-04-glass.png" alt="自研玻璃材質" width="280"><br><sub><b>04</b> 自研玻璃材質</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/zh-TW/03-note-links.png" alt="雙向連結與立體關聯" width="280"><br><sub><b>03</b> 雙向連結與立體關聯</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/zh-TW/04-glass.png" alt="自研玻璃材質" width="280"><br><sub><b>04</b> 自研玻璃材質</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-05-xiaoyi-tts.png" alt="小藝朗讀與 TTS 語音生成" width="280"><br><sub><b>05</b> 小藝朗讀與 TTS 語音生成</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-06-huawei-brushes.png" alt="華為原生筆刷" width="280"><br><sub><b>06</b> 華為原生筆刷</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/zh-TW/05-xiaoyi-tts.png" alt="小藝朗讀與 TTS 語音生成" width="280"><br><sub><b>05</b> 小藝朗讀與 TTS 語音生成</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/zh-TW/06-huawei-brushes.png" alt="華為原生筆刷" width="280"><br><sub><b>06</b> 華為原生筆刷</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-07-memory-palace.png" alt="記得記憶宮殿" width="280"><br><sub><b>07</b> 記得記憶宮殿</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-08-sync.png" alt="同步與備份" width="280"><br><sub><b>08</b> 同步與備份</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/zh-TW/07-memory-palace.png" alt="記得記憶宮殿" width="280"><br><sub><b>07</b> 記得記憶宮殿</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/zh-TW/08-sync.png" alt="同步與備份" width="280"><br><sub><b>08</b> 同步與備份</sub></td>
   </tr>
 </table>
 

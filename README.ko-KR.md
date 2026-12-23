@@ -24,7 +24,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.en-GB.md">English (UK)</a> · <a href="README.en-US.md">English (US)</a> · <a href="README.it-IT.md">Italiano</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.vi-VN.md">Tiếng Việt</a> · <strong>한국어</strong> · <a href="README.ru-RU.md">Русский</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a></p>
 
-<p align="center"><img src="hosting/assets/jidecards-26.12.17.22-desktop-01-jidecards.png" alt="JideCards" width="760"></p>
+<p align="center"><img src="hosting/assets/promo/ko-KR/desktop-01-jidecards.png" alt="JideCards" width="760"></p>
 
 JideCards는 네이티브 ArkTS/ArkUI로 인터페이스를 구축하고, 저장·템플릿 렌더링·스케줄링·동기화에 고정 버전 Anki Rust Core를 사용합니다. FSRS 6, 양방향 링크, 자체 유리 재질, 샤오이 자동 읽기, 화웨이 네이티브 브러시, 3D 기억의 궁전 및 AnkiWeb/Huawei Cloud/LAN 동기화를 지원합니다.
 
@@ -39,20 +39,20 @@ JideCards는 네이티브 ArkTS/ArkUI로 인터페이스를 구축하고, 저장
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-01-jidecards.png" alt="HarmonyOS 네이티브, 전체 Anki 코어" width="280"><br><sub><b>01</b> HarmonyOS 네이티브, 전체 Anki 코어</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-02-fsrs6.png" alt="FSRS 6 기억 알고리즘" width="280"><br><sub><b>02</b> FSRS 6 기억 알고리즘</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ko-KR/01-jidecards.png" alt="HarmonyOS 네이티브, 전체 Anki 코어" width="280"><br><sub><b>01</b> HarmonyOS 네이티브, 전체 Anki 코어</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ko-KR/02-fsrs6.png" alt="FSRS 6 기억 알고리즘" width="280"><br><sub><b>02</b> FSRS 6 기억 알고리즘</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-03-note-links.png" alt="양방향 링크" width="280"><br><sub><b>03</b> 양방향 링크</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-04-glass.png" alt="자체 유리 재질" width="280"><br><sub><b>04</b> 자체 유리 재질</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ko-KR/03-note-links.png" alt="양방향 링크" width="280"><br><sub><b>03</b> 양방향 링크</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ko-KR/04-glass.png" alt="자체 유리 재질" width="280"><br><sub><b>04</b> 자체 유리 재질</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-05-xiaoyi-tts.png" alt="샤오이 읽기 및 TTS 생성" width="280"><br><sub><b>05</b> 샤오이 읽기 및 TTS 생성</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-06-huawei-brushes.png" alt="화웨이 네이티브 브러시" width="280"><br><sub><b>06</b> 화웨이 네이티브 브러시</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ko-KR/05-xiaoyi-tts.png" alt="샤오이 읽기 및 TTS 생성" width="280"><br><sub><b>05</b> 샤오이 읽기 및 TTS 생성</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ko-KR/06-huawei-brushes.png" alt="화웨이 네이티브 브러시" width="280"><br><sub><b>06</b> 화웨이 네이티브 브러시</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-07-memory-palace.png" alt="기억의 궁전 (3D)" width="280"><br><sub><b>07</b> 기억의 궁전 (3D)</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-08-sync.png" alt="동기화 및 백업" width="280"><br><sub><b>08</b> 동기화 및 백업</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ko-KR/07-memory-palace.png" alt="기억의 궁전 (3D)" width="280"><br><sub><b>07</b> 기억의 궁전 (3D)</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ko-KR/08-sync.png" alt="동기화 및 백업" width="280"><br><sub><b>08</b> 동기화 및 백업</sub></td>
   </tr>
 </table>
 

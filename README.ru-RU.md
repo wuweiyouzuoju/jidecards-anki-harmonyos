@@ -24,7 +24,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.en-GB.md">English (UK)</a> · <a href="README.en-US.md">English (US)</a> · <a href="README.it-IT.md">Italiano</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.vi-VN.md">Tiếng Việt</a> · <a href="README.ko-KR.md">한국어</a> · <strong>Русский</strong> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a></p>
 
-<p align="center"><img src="hosting/assets/jidecards-26.12.17.22-desktop-01-jidecards.png" alt="JideCards" width="760"></p>
+<p align="center"><img src="hosting/assets/promo/ru-RU/desktop-01-jidecards.png" alt="JideCards" width="760"></p>
 
 JideCards сочетает нативный интерфейс ArkTS/ArkUI с зафиксированным ядром Anki Rust для хранения, шаблонов, планирования и синхронизации. Поддерживает FSRS 6, двусторонние ссылки, собственное стекло, автоозвучивание Xiaoyi при перевороте, кисти Huawei, 3D-дворец памяти и синхронизацию AnkiWeb, Huawei Cloud и LAN.
 
@@ -39,20 +39,20 @@ JideCards сочетает нативный интерфейс ArkTS/ArkUI с з
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-01-jidecards.png" alt="Нативная HarmonyOS, полное ядро Anki" width="280"><br><sub><b>01</b> Нативная HarmonyOS, полное ядро Anki</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-02-fsrs6.png" alt="Алгоритм FSRS 6" width="280"><br><sub><b>02</b> Алгоритм FSRS 6</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ru-RU/01-jidecards.png" alt="Нативная HarmonyOS, полное ядро Anki" width="280"><br><sub><b>01</b> Нативная HarmonyOS, полное ядро Anki</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ru-RU/02-fsrs6.png" alt="Алгоритм FSRS 6" width="280"><br><sub><b>02</b> Алгоритм FSRS 6</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-03-note-links.png" alt="Двусторонние ссылки" width="280"><br><sub><b>03</b> Двусторонние ссылки</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-04-glass.png" alt="Собственный стеклянный материал" width="280"><br><sub><b>04</b> Собственный стеклянный материал</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ru-RU/03-note-links.png" alt="Двусторонние ссылки" width="280"><br><sub><b>03</b> Двусторонние ссылки</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ru-RU/04-glass.png" alt="Собственный стеклянный материал" width="280"><br><sub><b>04</b> Собственный стеклянный материал</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-05-xiaoyi-tts.png" alt="Озвучивание Xiaoyi и TTS" width="280"><br><sub><b>05</b> Озвучивание Xiaoyi и TTS</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-06-huawei-brushes.png" alt="Нативные кисти Huawei" width="280"><br><sub><b>06</b> Нативные кисти Huawei</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ru-RU/05-xiaoyi-tts.png" alt="Озвучивание Xiaoyi и TTS" width="280"><br><sub><b>05</b> Озвучивание Xiaoyi и TTS</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ru-RU/06-huawei-brushes.png" alt="Нативные кисти Huawei" width="280"><br><sub><b>06</b> Нативные кисти Huawei</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-07-memory-palace.png" alt="3D-дворец памяти" width="280"><br><sub><b>07</b> 3D-дворец памяти</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-08-sync.png" alt="Синхронизация и бэкап" width="280"><br><sub><b>08</b> Синхронизация и бэкап</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ru-RU/07-memory-palace.png" alt="3D-дворец памяти" width="280"><br><sub><b>07</b> 3D-дворец памяти</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/ru-RU/08-sync.png" alt="Синхронизация и бэкап" width="280"><br><sub><b>08</b> Синхронизация и бэкап</sub></td>
   </tr>
 </table>
 

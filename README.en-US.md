@@ -24,7 +24,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.en-GB.md">English (UK)</a> · <strong>English (US)</strong> · <a href="README.it-IT.md">Italiano</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.vi-VN.md">Tiếng Việt</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a></p>
 
-<p align="center"><img src="hosting/assets/jidecards-26.12.17.22-desktop-01-jidecards.png" alt="JideCards" width="760"></p>
+<p align="center"><img src="hosting/assets/promo/en-US/desktop-01-jidecards.png" alt="JideCards" width="760"></p>
 
 JideCards combines a native ArkTS/ArkUI interface with the pinned Anki Rust Core for storage, template rendering, scheduling, and sync. It brings FSRS 6 spaced repetition, bidirectional note links, custom glass material, Xiaoyi TTS with auto-read on flip, Huawei native brushes, 3D Memory Palace, and sync via AnkiWeb, Huawei Cloud, or direct LAN pairing.
 
@@ -39,20 +39,20 @@ JideCards combines a native ArkTS/ArkUI interface with the pinned Anki Rust Core
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-01-jidecards.png" alt="Native HarmonyOS, Full Anki Core" width="280"><br><sub><b>01</b> Native HarmonyOS, Full Anki Core</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-02-fsrs6.png" alt="FSRS 6 Memory Algorithm" width="280"><br><sub><b>02</b> FSRS 6 Memory Algorithm</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/en-US/01-jidecards.png" alt="Native HarmonyOS, Full Anki Core" width="280"><br><sub><b>01</b> Native HarmonyOS, Full Anki Core</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/en-US/02-fsrs6.png" alt="FSRS 6 Memory Algorithm" width="280"><br><sub><b>02</b> FSRS 6 Memory Algorithm</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-03-note-links.png" alt="Bidirectional Links" width="280"><br><sub><b>03</b> Bidirectional Links</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-04-glass.png" alt="Custom Glass Material" width="280"><br><sub><b>04</b> Custom Glass Material</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/en-US/03-note-links.png" alt="Bidirectional Links" width="280"><br><sub><b>03</b> Bidirectional Links</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/en-US/04-glass.png" alt="Custom Glass Material" width="280"><br><sub><b>04</b> Custom Glass Material</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-05-xiaoyi-tts.png" alt="Xiaoyi Read-Aloud & TTS" width="280"><br><sub><b>05</b> Xiaoyi Read-Aloud & TTS</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-06-huawei-brushes.png" alt="Huawei Native Brushes" width="280"><br><sub><b>06</b> Huawei Native Brushes</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/en-US/05-xiaoyi-tts.png" alt="Xiaoyi Read-Aloud & TTS" width="280"><br><sub><b>05</b> Xiaoyi Read-Aloud & TTS</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/en-US/06-huawei-brushes.png" alt="Huawei Native Brushes" width="280"><br><sub><b>06</b> Huawei Native Brushes</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-07-memory-palace.png" alt="Jide Memory Palace" width="280"><br><sub><b>07</b> Jide Memory Palace</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-08-sync.png" alt="Sync & Backup" width="280"><br><sub><b>08</b> Sync & Backup</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/en-US/07-memory-palace.png" alt="Jide Memory Palace" width="280"><br><sub><b>07</b> Jide Memory Palace</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/en-US/08-sync.png" alt="Sync & Backup" width="280"><br><sub><b>08</b> Sync & Backup</sub></td>
   </tr>
 </table>
 

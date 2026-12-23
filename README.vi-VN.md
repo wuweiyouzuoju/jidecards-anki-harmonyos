@@ -24,7 +24,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.en-GB.md">English (UK)</a> · <a href="README.en-US.md">English (US)</a> · <a href="README.it-IT.md">Italiano</a> · <a href="README.ja-JP.md">日本語</a> · <strong>Tiếng Việt</strong> · <a href="README.ko-KR.md">한국어</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a></p>
 
-<p align="center"><img src="hosting/assets/jidecards-26.12.17.22-desktop-01-jidecards.png" alt="JideCards" width="760"></p>
+<p align="center"><img src="hosting/assets/promo/vi-VN/desktop-01-jidecards.png" alt="JideCards" width="760"></p>
 
 JideCards kết hợp giao diện ArkTS/ArkUI gốc với nhân Anki Rust cho lưu trữ, hiển thị mẫu thẻ, lập lịch và đồng bộ. Hỗ trợ FSRS 6, liên kết hai chiều, chất liệu kính tự phát triển, đọc tự động Xiaoyi khi lật thẻ, bút gốc Huawei, Cung điện trí nhớ 3D cùng đồng bộ AnkiWeb, Huawei Cloud và LAN.
 
@@ -39,20 +39,20 @@ JideCards kết hợp giao diện ArkTS/ArkUI gốc với nhân Anki Rust cho l�
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-01-jidecards.png" alt="HarmonyOS gốc, đầy đủ nhân Anki" width="280"><br><sub><b>01</b> HarmonyOS gốc, đầy đủ nhân Anki</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-02-fsrs6.png" alt="Thuật toán FSRS 6" width="280"><br><sub><b>02</b> Thuật toán FSRS 6</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/vi-VN/01-jidecards.png" alt="HarmonyOS gốc, đầy đủ nhân Anki" width="280"><br><sub><b>01</b> HarmonyOS gốc, đầy đủ nhân Anki</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/vi-VN/02-fsrs6.png" alt="Thuật toán FSRS 6" width="280"><br><sub><b>02</b> Thuật toán FSRS 6</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-03-note-links.png" alt="Liên kết hai chiều" width="280"><br><sub><b>03</b> Liên kết hai chiều</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-04-glass.png" alt="Chất liệu kính tự phát triển" width="280"><br><sub><b>04</b> Chất liệu kính tự phát triển</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/vi-VN/03-note-links.png" alt="Liên kết hai chiều" width="280"><br><sub><b>03</b> Liên kết hai chiều</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/vi-VN/04-glass.png" alt="Chất liệu kính tự phát triển" width="280"><br><sub><b>04</b> Chất liệu kính tự phát triển</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-05-xiaoyi-tts.png" alt="Đọc Xiaoyi & tạo giọng TTS" width="280"><br><sub><b>05</b> Đọc Xiaoyi & tạo giọng TTS</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-06-huawei-brushes.png" alt="Bút gốc Huawei" width="280"><br><sub><b>06</b> Bút gốc Huawei</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/vi-VN/05-xiaoyi-tts.png" alt="Đọc Xiaoyi & tạo giọng TTS" width="280"><br><sub><b>05</b> Đọc Xiaoyi & tạo giọng TTS</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/vi-VN/06-huawei-brushes.png" alt="Bút gốc Huawei" width="280"><br><sub><b>06</b> Bút gốc Huawei</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-07-memory-palace.png" alt="Cung điện trí nhớ 3D" width="280"><br><sub><b>07</b> Cung điện trí nhớ 3D</sub></td>
-    <td align="center" width="50%"><img src="hosting/assets/jidecards-26.12.17.22-phone-08-sync.png" alt="Đồng bộ & sao lưu" width="280"><br><sub><b>08</b> Đồng bộ & sao lưu</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/vi-VN/07-memory-palace.png" alt="Cung điện trí nhớ 3D" width="280"><br><sub><b>07</b> Cung điện trí nhớ 3D</sub></td>
+    <td align="center" width="50%"><img src="hosting/assets/promo/vi-VN/08-sync.png" alt="Đồng bộ & sao lưu" width="280"><br><sub><b>08</b> Đồng bộ & sao lưu</sub></td>
   </tr>
 </table>
 
