@@ -12,14 +12,19 @@ export async function loadContent(root) {
   const work = data.works[0];
   work.sourceVersion = app.versionName;
   work.sourceVersionCode = app.versionCode;
+  const notes = await readFile(path.join(root, 'docs/releases', app.versionName + '.md'), 'utf8');
+  const changes = [...notes.matchAll(/^(?:-|\d+\.) (.+)$/gm)].map(match => match[1].trim());
+  if (!changes.length || !notes.includes(String(app.versionCode))) throw new Error('Missing current release notes or build code');
+  work.sourceUpdate.changes = changes;
   const market = work.marketplace;
   const jide = work.detailSections.find(section => section.id === 'jide');
   const jideDefaults = { visible: '默认显示', hidden: '默认隐藏' };
   const entryDefault = jideDefaults[market.jide?.entryDefault];
-  if (!entryDefault || !market.jide.evidence.includes(`/blob/v${market.version}/`)) {
-    throw new Error('JIDE availability must cite a source for the listed marketplace release.');
+  const jideVersion = market.jide?.version;
+  if (!entryDefault || !market.jide.evidence.includes(`/blob/v${jideVersion}/`)) {
+    throw new Error('JIDE availability must cite a source for the documented release.');
   }
-  jide.availability = `公开发布的 ${market.version} 版本配置中，JIDE 入口${entryDefault}。使用 JIDE 需要配置模型服务。使用联网检索时，还需在应用中开启联网并配置搜索凭据。`;
+  jide.availability = `JIDE 入口${entryDefault}。使用 JIDE 需要配置模型服务。使用联网检索时，还需在应用中开启联网并配置搜索凭据。`;
   const packageVersion = work.sourcePackage?.tag?.match(/^v(\d+\.\d+\.\d+(?:\.\d+)?)$/)?.[1];
   // 已发布下载包有独立事实来源；源码升版不能编造尚未发布的下载链接。
   if (!packageVersion || work.sourcePackage.fileName !== `jidecards-v${packageVersion}-signed.hap`) {

@@ -5,7 +5,7 @@
 <p align="center">
 
 [![CI](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml)
-[![Source 26.12.20.15](https://img.shields.io/badge/source-26.12.20.15-6750a4.svg)](AppScope/app.json5)
+[![Source 26.11.22.19](https://img.shields.io/badge/source-26.11.22.19-6750a4.svg)](AppScope/app.json5)
 [![HarmonyOS NEXT](https://img.shields.io/badge/platform-HarmonyOS%20NEXT-0a59f7.svg)](https://www.harmonyos.com/)
 [![AppGallery](https://img.shields.io/badge/AppGallery-Download-0a59f7.svg)](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue.svg)](LICENSE)
@@ -28,9 +28,8 @@
 
 JideCards associe une interface native ArkTS/ArkUI au cœur Rust d’Anki (stockage, modèles, planification et synchronisation). Elle intègre FSRS 6, les liens bidirectionnels, un matériau verre sur mesure, la lecture Xiaoyi automatique au retournement, les pinceaux natifs Huawei, le Palais de la mémoire 3D et la synchronisation AnkiWeb, Huawei Cloud ou LAN.
 
-**Version actuelle du code source: 26.12.20.15 (versionCode 3173)**
+**Version actuelle du code source: 26.11.22.19 (versionCode 3159)** · [26.11.22.19](docs/releases/26.11.22.19.md)
 
-- **Mise à jour 26.12.20.15**: La lecture Xiaoyi ajoute « Lecture automatique au retournement » pour lire la face affichée à chaque changement.
 - Disponible sur HarmonyOS. Les versions iOS, iPadOS et Android sont prévues avant le 15 janvier 2027.
 
 > JideCards est un projet open source indépendant, non affilié à Ankitects, AnkiWeb ou AnkiDroid.

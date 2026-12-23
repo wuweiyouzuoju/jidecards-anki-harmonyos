@@ -5,7 +5,7 @@
 <p align="center">
 
 [![CI](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml)
-[![Source 26.12.20.15](https://img.shields.io/badge/source-26.12.20.15-6750a4.svg)](AppScope/app.json5)
+[![Source 26.11.22.19](https://img.shields.io/badge/source-26.11.22.19-6750a4.svg)](AppScope/app.json5)
 [![HarmonyOS NEXT](https://img.shields.io/badge/platform-HarmonyOS%20NEXT-0a59f7.svg)](https://www.harmonyos.com/)
 [![AppGallery](https://img.shields.io/badge/AppGallery-Download-0a59f7.svg)](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue.svg)](LICENSE)
@@ -28,9 +28,8 @@
 
 JideCards는 네이티브 ArkTS/ArkUI로 인터페이스를 구축하고, 저장·템플릿 렌더링·스케줄링·동기화에 고정 버전 Anki Rust Core를 사용합니다. FSRS 6, 양방향 링크, 자체 유리 재질, 샤오이 자동 읽기, 화웨이 네이티브 브러시, 3D 기억의 궁전 및 AnkiWeb/Huawei Cloud/LAN 동기화를 지원합니다.
 
-**현재 소스 버전: 26.12.20.15 (versionCode 3173)**
+**현재 소스 버전: 26.11.22.19 (versionCode 3159)** · [26.11.22.19](docs/releases/26.11.22.19.md)
 
-- **26.12.20.15 업데이트**: 샤오이 읽기에 "넘김 시 자동 읽기"가 추가되어 카드를 뒤집거나 전환할 때마다 현재 면을 자동으로 읽어 줍니다.
 - HarmonyOS 버전은 지금 이용 가능하며, iOS·iPadOS·Android 버전은 2027년 1월 15일 이전 출시 예정입니다.
 
 > JideCards는 독립 오픈소스 프로젝트이며 Ankitects, AnkiWeb 또는 AnkiDroid와 무관합니다.

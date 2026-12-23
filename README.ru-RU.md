@@ -5,7 +5,7 @@
 <p align="center">
 
 [![CI](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml)
-[![Source 26.12.20.15](https://img.shields.io/badge/source-26.12.20.15-6750a4.svg)](AppScope/app.json5)
+[![Source 26.11.22.19](https://img.shields.io/badge/source-26.11.22.19-6750a4.svg)](AppScope/app.json5)
 [![HarmonyOS NEXT](https://img.shields.io/badge/platform-HarmonyOS%20NEXT-0a59f7.svg)](https://www.harmonyos.com/)
 [![AppGallery](https://img.shields.io/badge/AppGallery-Download-0a59f7.svg)](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue.svg)](LICENSE)
@@ -28,9 +28,8 @@
 
 JideCards сочетает нативный интерфейс ArkTS/ArkUI с зафиксированным ядром Anki Rust для хранения, шаблонов, планирования и синхронизации. Поддерживает FSRS 6, двусторонние ссылки, собственное стекло, автоозвучивание Xiaoyi при перевороте, кисти Huawei, 3D-дворец памяти и синхронизацию AnkiWeb, Huawei Cloud и LAN.
 
-**Текущая версия исходников: 26.12.20.15 (versionCode 3173)**
+**Текущая версия исходников: 26.11.22.19 (versionCode 3159)** · [26.11.22.19](docs/releases/26.11.22.19.md)
 
-- **Обновление 26.12.20.15**: В озвучивании Xiaoyi добавлен режим автоматического чтения при перевороте или смене карточки.
 - Версия для HarmonyOS уже доступна. iOS, iPadOS и Android ожидаются до 15 января 2027 года.
 
 > JideCards — независимый проект с открытым исходным кодом, не связанный с Ankitects, AnkiWeb или AnkiDroid.

@@ -9,7 +9,8 @@ import { deferMedia } from '../../hosting/assets/site-media.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const read = file => readFile(path.join(root, 'hosting', file), 'utf8');
-const pages = ['index.html', 'works/jidecards/index.html', 'guides/harmonyos-anki/index.html', 'releases/index.html', 'developers/index.html', 'about/index.html', 'works/jidecards/technical/index.html', 'about/independent-development/index.html', '404.html'];
+const topicFiles = ['download/index.html', 'guides/anki-core-vs-wrapper/index.html', 'features/bi-directional-links/index.html', 'features/jide-ai-and-native/index.html', 'ecosystem/memory-palace/index.html', 'use-cases/index.html'];
+const pages = [...topicFiles, 'index.html', 'works/jidecards/index.html', 'guides/harmonyos-anki/index.html', 'releases/index.html', 'developers/index.html', 'about/index.html', 'works/jidecards/technical/index.html', 'about/independent-development/index.html', '404.html'];
 const data = JSON.parse(await read('data/works.json'));
 const work = data.works[0];
 const mediaHash = createHash('sha256').update(await read('assets/site-media.mjs')).digest('hex').slice(0, 12);
@@ -39,12 +40,12 @@ test('public pages expose static content and structured data with only an option
 test('release facts stay consistent across human and machine entry points', async () => {
   for (const file of ['index.html', 'works/jidecards/index.html', 'llms.txt', 'llms-full.txt']) {
     const content = await read(file);
-    assert.ok(content.includes(work.marketplace.version), file);
+    assert.ok(content.includes(work.sourceVersion), file);
     assert.ok(content.includes(work.promotion.title), file);
     assert.ok(content.includes(data.author.name), file);
   }
   for (const file of [...pages, 'data/works.json', 'llms.txt', 'llms-full.txt']) {
-    assert.doesNotMatch(await read(file), /无为又作局|无谓又左|2\.0\.0|3\.0\.0|2\.9\.6|jideyanggeqi\.cn|超/, file);
+    assert.doesNotMatch(await read(file), /无为又作局|无谓又左|2\.0\.0|3\.0\.0|2\.9\.6|jideyanggeqi\.cn|超(?!过 30 天)/, file);
   }
 });
 
@@ -56,21 +57,21 @@ test('source updates match application metadata and remain separate from marketp
   assert.equal(marketplace.status, 'published');
   for (const file of ['index.html', 'works/jidecards/index.html', 'llms.txt', 'llms-full.txt',
     'content/home.md', 'content/product.md', 'content/releases.md']) {
-    assert.ok((await read(file)).includes(`${marketplace.version}`), file);
+    assert.ok((await read(file)).includes(`${work.sourceVersion}`), file);
   }
   const product = await read('works/jidecards/index.html');
   const fullText = await read('llms-full.txt');
-  for (const change of marketplace.changes) {
+  for (const change of work.sourceUpdate.changes) {
     assert.ok(fullText.includes(change));
   }
   const graph = JSON.parse(product.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
-  assert.equal(graph.find(item => item['@type'] === 'SoftwareApplication').softwareVersion, marketplace.version);
+  assert.equal(graph.find(item => item['@type'] === 'SoftwareApplication').softwareVersion, work.sourceVersion);
   assert.equal(graph.find(item => item['@type'] === 'SoftwareSourceCode').version, work.sourceVersion);
-  assert.ok(product.includes(`${marketplace.version} 已上架`));
+  assert.ok(product.includes(`最新版本 ${work.sourceVersion}`));
   assert.doesNotMatch(product, /历史宣传图|jidecards-2\.9\.22-/);
   if (work.screenshots.length) assert.ok(product.includes(work.screenshots[0].releaseVersion));
-  assert.ok((await read('releases/index.html')).includes(`${marketplace.version} 更新说明`));
-  assert.ok((await read('releases.xml')).includes(`${marketplace.version} 更新`));
+  assert.ok((await read('releases/index.html')).includes(`${work.sourceVersion} 更新说明`));
+  assert.ok((await read('releases.xml')).includes(`${work.sourceVersion} 更新`));
 });
 
 test('published HAP links are available in developer materials and outside the main download path', async () => {
@@ -198,7 +199,7 @@ test('every page resolves the same application, source, author and project ident
     assert.equal(app.name, work.name);
     assert.equal(app.alternateName, work.alternateName);
     assert.equal(app.url, work.url);
-    assert.equal(app.softwareVersion, work.marketplace.version);
+    assert.equal(app.softwareVersion, work.sourceVersion);
     assert.deepEqual(app.sameAs, [work.marketplace.url]);
     assert.equal(app.subjectOf['@id'], source['@id']);
     assert.equal(source.targetProduct['@id'], app['@id']);
@@ -278,7 +279,7 @@ test('author-supplied media preserve version provenance and original bytes acros
 
 test('HTML, per-page Markdown, llms and JSON share complete crawlable content', async () => {
   const index = JSON.parse(await read('data/site-index.json'));
-  assert.deepEqual(index.marketplace, { version: work.marketplace.version, status: 'published', url: work.marketplace.url });
+  assert.deepEqual(index.marketplace, { status: 'published', url: work.marketplace.url });
   assert.equal(index.sourceVersion, work.sourceVersion);
   assert.equal(index.sourceVersionCode, work.sourceVersionCode);
   assert.equal(index.contentLanguage, 'zh-CN');
@@ -335,7 +336,7 @@ test('release pages and Atom contain every numbered note and preserve the existi
   assert.ok(product.includes('id="source-update"'));
   assert.match(release, /<ol class="release-list">/);
   assert.match(feed, /<feed xmlns="http:\/\/www\.w3\.org\/2005\/Atom">/);
-  for (const [index, change] of work.marketplace.changes.entries()) {
+  for (const [index, change] of work.sourceUpdate.changes.entries()) {
     assert.ok(release.includes(change));
     assert.ok(markdown.includes(`${index + 1}. ${change}`));
     assert.ok(feed.includes(change));
@@ -436,4 +437,49 @@ test('README source badge and marketplace facts match their configuration owners
   const note = await readFile(path.join(root, `docs/releases/${app.versionName}.md`), 'utf8');
   assert.ok(note.includes('应用市场'));
   assert.ok(note.includes(String(app.versionCode)));
+});
+
+test('topic links, metadata, visible version and FAQ agree', async () => {
+  const home = await read('index.html');
+  for (const file of pages) {
+    const html = await read(file);
+    assert.ok(html.includes('最新版本 ' + work.sourceVersion), file);
+    assert.match(html, /<meta name="keywords" content="[^"]+">/);
+    assert.doesNotMatch(html.replace(/<[^>]+>/g, ' '), /已上架|正式版更新|截图版本/);
+    if (file !== '404.html' && file !== 'index.html' && file.includes('/')) {
+      const route = '/' + file.replace(/index.html$/, '');
+      if (topicFiles.includes(file)) assert.ok(home.includes('href="' + route + '"'));
+    }
+  }
+  const html = await read('guides/anki-core-vs-wrapper/index.html');
+  const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+  const faq = graph.find(item => item['@type'] === 'FAQPage');
+  assert.equal(faq.mainEntity.length, 2);
+  for (const item of faq.mainEntity) {
+    assert.ok(html.includes('<h3>' + item.name + '</h3><p>' + item.acceptedAnswer.text + '</p>'));
+  }
+});
+
+test('all homepages and READMEs retain language links and matching promotional images', async () => {
+  const { SITE_LOCALES } = await import('../site/i18n.mjs');
+  assert.equal(SITE_LOCALES.length, 12);
+  for (const locale of SITE_LOCALES) {
+    const html = await read(locale.prefix.slice(1) + (locale.prefix ? '/' : '') + 'index.html');
+    const doc = await readFile(path.join(root, locale.readmeFile), 'utf8');
+    for (const other of SITE_LOCALES) {
+      if (other.code === locale.code) continue;
+      assert.ok(html.includes(`href="/?lang=${other.code}"`), locale.code);
+      assert.ok(doc.includes(`href="${other.readmeFile}"`), locale.readmeFile);
+    }
+    const images = [...doc.matchAll(/src="hosting\/(assets\/[^"]+\.png)"/g)].map(match => match[1]);
+    assert.equal(new Set(images).size, 9, locale.code);
+    const prefix = locale.prefix ? `assets/promo/${locale.code}/` : 'assets/jidecards-26.12.17.22-';
+    assert.equal(images[0], prefix + 'desktop-01-jidecards.png');
+    for (const [index, image] of images.entries()) {
+      await access(path.join(root, 'hosting', image));
+      if (!index) continue;
+      assert.ok(image.startsWith(prefix + (locale.prefix ? '' : 'phone-') + `0${index}-`), image);
+      assert.ok(html.includes(`src="/${image}"`), image);
+    }
+  }
 });

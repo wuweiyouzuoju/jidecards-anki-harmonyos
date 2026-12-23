@@ -5,7 +5,7 @@
 <p align="center">
 
 [![CI](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml)
-[![Source 26.12.20.15](https://img.shields.io/badge/source-26.12.20.15-6750a4.svg)](AppScope/app.json5)
+[![Source 26.11.22.19](https://img.shields.io/badge/source-26.11.22.19-6750a4.svg)](AppScope/app.json5)
 [![HarmonyOS NEXT](https://img.shields.io/badge/platform-HarmonyOS%20NEXT-0a59f7.svg)](https://www.harmonyos.com/)
 [![AppGallery](https://img.shields.io/badge/AppGallery-Download-0a59f7.svg)](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue.svg)](LICENSE)
@@ -28,9 +28,8 @@
 
 JideCards combines a native ArkTS/ArkUI interface with the pinned Anki Rust Core for storage, template rendering, scheduling, and synchronisation. It brings FSRS 6 spaced repetition, bidirectional note links, custom glass material, Xiaoyi TTS with auto-read on flip, Huawei native brushes, 3D Memory Palace, and sync via AnkiWeb, Huawei Cloud, or direct LAN pairing.
 
-**Current source version: 26.12.20.15 (versionCode 3173)**
+**Current source version: 26.11.22.19 (versionCode 3159)** · [26.11.22.19](docs/releases/26.11.22.19.md)
 
-- **26.12.20.15 Update**: Xiaoyi TTS now adds "Auto-read on flip": every card flip or switch automatically reads the current side aloud.
 - HarmonyOS is available now. iOS, iPadOS, and Android editions are planned before 15 January 2027.
 
 > JideCards is an independent open-source project and is not affiliated with or endorsed by Ankitects, AnkiWeb, or AnkiDroid.

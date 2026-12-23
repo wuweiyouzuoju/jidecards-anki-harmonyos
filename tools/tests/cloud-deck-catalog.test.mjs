@@ -6,7 +6,7 @@ import { 解析云端牌组目录 } from '../../entry/src/main/ets/model/云端�
 
 const 目录路径 = new URL('../../hosting/cloud-decks.json', import.meta.url);
 
-test('托管目录保留既有七项并提供中文文件名的中高考语音包、托福和文言文', async () => {
+test('托管目录保留既有牌组并包含本次新增的四个牌组', async () => {
   const 目录文本 = await readFile(目录路径, 'utf8');
   const 目录 = 解析云端牌组目录(目录文本);
 
@@ -33,6 +33,10 @@ test('托管目录保留既有七项并提供中文文件名的中高考语音�
       { id: 'zhongkao-english-curriculum-2025', name: '中考英语词汇·课标语音版', version: '1.1.1', size: 21947528, cardCount: 3484, accessType: 'public', fileName: '中考英语词汇（课标语音版1.1.1）.apkg' },
       { id: 'toefl-green-book-vocabulary', name: 'TOEFL托福词汇（绿宝书）', version: '1.1.0', size: 78549928, cardCount: 8254, accessType: 'public', fileName: 'TOEFL托福词汇（绿宝书·优化版）.apkg' },
       { id: 'classical-chinese-content-function-words', name: '文言文实词与虚词', version: '1.1.0', size: 77960, cardCount: 481, accessType: 'public', fileName: '文言文实词与虚词（语境辨义优化版）.apkg' },
+      { id: 'high-school-math-formulas', name: '高中数学公式大全', version: '1.0.0', size: 164877, cardCount: 1034, accessType: 'public', fileName: '高中数学公式大全-20261124172329.apkg' },
+      { id: 'medical-foundations', name: '医学基础知识', version: '1.0.0', size: 1436896, cardCount: 14124, accessType: 'public', fileName: '医学基础知识_14124张_优化模板.apkg' },
+      { id: 'cet4-bilingual-vocabulary', name: '大学英语四级 CET-4 · 4199词 · 双语例句（无音频速刷）', version: '1.0.0', size: 709668, cardCount: 4199, accessType: 'public', fileName: '大学英语四级 CET-4 · 4199词 · 双语例句-20261111163002.apkg' },
+      { id: 'postgraduate-politics', name: '考研政治核心考点', version: '1.0.0', size: 28701, cardCount: 54, accessType: 'public', fileName: '考研政治核心考点_优化模板.apkg' },
     ],
   );
 

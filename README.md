@@ -5,7 +5,7 @@
 <p align="center">
 
 [![CI](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml)
-[![Source 26.12.20.15](https://img.shields.io/badge/source-26.12.20.15-6750a4.svg)](AppScope/app.json5)
+[![Source 26.11.22.19](https://img.shields.io/badge/source-26.11.22.19-6750a4.svg)](AppScope/app.json5)
 [![HarmonyOS NEXT](https://img.shields.io/badge/platform-HarmonyOS%20NEXT-0a59f7.svg)](https://www.harmonyos.com/)
 [![AppGallery](https://img.shields.io/badge/AppGallery-Download-0a59f7.svg)](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue.svg)](LICENSE)
@@ -29,9 +29,9 @@
 
 记得闪卡是面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，适配鸿蒙手机、平板和电脑。界面由原生 ArkTS/ArkUI 构建，集合、模板渲染、调度和同步复用锁定版本的 Anki Rust Core。支持 **FSRS 6 记忆算法**、**双向链接与立体关联**、**自研玻璃材质**、**小艺朗读与翻页自动朗读**、**华为原生笔刷**、**记得记忆宫殿**，以及 AnkiWeb、华为云空间与设备直连同步。
 
-**当前源码版本：26.12.20.15（versionCode 3173）**
+**当前源码版本：26.11.22.19（versionCode 3159）**
 
-- **26.12.20.15 更新**：小艺朗读新增「翻页自动朗读」，开启后每次翻面或切换卡片都会自动朗读当前面内容。
+- [26.11.22.19 更新说明](docs/releases/26.11.22.19.md)
 - **跨平台计划**：HarmonyOS 版现已可用；iOS、iPadOS 和 Android 版预计于 2027 年 1 月 15 日前推出，详见 [各平台下载](https://jidecards.com/download/)。
 
 仓库版本号只以 [AppScope/app.json5](AppScope/app.json5) 为准；应用市场实际上架的版本以 AppGallery 页面为准，README 不另行维护商店版本号。

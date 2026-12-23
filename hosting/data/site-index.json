@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-17",
   "origin": "https://jidecards.com",
-  "sourceVersion": "26.12.20.15",
-  "sourceVersionCode": 3173,
+  "sourceVersion": "26.11.22.19",
+  "sourceVersionCode": 3159,
   "marketplace": {
     "status": "published",
     "url": "https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare"
@@ -115,8 +115,8 @@
     },
     {
       "path": "/releases/",
-      "title": "26.12.20.15 更新说明",
-      "description": "小艺朗读新增「翻页自动朗读」，开启后，每次翻面或切换卡片都会自动朗读当前面的内容。",
+      "title": "26.11.22.19 更新说明",
+      "description": "新增面向鸿蒙电脑的独立应用「记得闪卡 PC」，与原版可同时安装。",
       "markdown": "/content/releases.md",
       "url": "https://jidecards.com/releases/",
       "markdownUrl": "https://jidecards.com/content/releases.md",

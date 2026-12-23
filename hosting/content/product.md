@@ -4,7 +4,7 @@
 
 简单好用的闪卡软件，兼容 Anki 牌组。背单词、记知识点、备考都能用，多设备同步学习进度。现已支持鸿蒙手机、平板和电脑，iOS 和 Android 版即将推出。
 
-- 最新版本 26.12.20.15
+- 最新版本 26.11.22.19
 - 平台：HarmonyOS NEXT
 - 许可证：AGPL-3.0-or-later
 - 作者：[可塑性天赋](https://jidecards.com/about/)
@@ -249,4 +249,4 @@
 
 应用免费下载，采用 AGPL-3.0-or-later 许可证。GitHub、Gitee 和 GitCode 都提供项目仓库。
 
-[进阶功能与兼容性](https://jidecards.com/works/jidecards/technical/) · [26.12.20.15 更新说明](https://jidecards.com/releases/)
+[进阶功能与兼容性](https://jidecards.com/works/jidecards/technical/) · [26.11.22.19 更新说明](https://jidecards.com/releases/)

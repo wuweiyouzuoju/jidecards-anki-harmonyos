@@ -63,3 +63,36 @@ test('deployed asset routing runs domain redirects before any static file', asyn
   assert.deepEqual(config.routes.map(route => route.pattern).sort(), ['jidecards.com', 'jideyanggeqi.cn', 'www.jidecards.com', 'www.jideyanggeqi.cn']);
   assert.ok(config.routes.every(route => route.custom_domain === true));
 });
+
+test('root redirects browser Accept-Language to matching locale and honors explicit cookie/query overrides', async () => {
+  const env = { ASSETS: { fetch: () => new Response('zh-home') } };
+  const en = await worker.fetch(new Request('https://jidecards.com/', {
+    headers: { 'Accept-Language': 'en-GB,en;q=0.9', 'User-Agent': 'Mozilla/5.0' }
+  }), env);
+  assert.equal(en.status, 302);
+  assert.equal(en.headers.get('Location'), '/en-GB/');
+  assert.equal(en.headers.get('Vary'), 'Accept-Language');
+
+  const ja = await worker.fetch(new Request('https://jidecards.com/', {
+    headers: { 'Accept-Language': 'fr;q=0.5,ja-JP;q=0.9', 'User-Agent': 'Mozilla/5.0' }
+  }), env);
+  assert.equal(ja.status, 302);
+  assert.equal(ja.headers.get('Location'), '/ja-JP/');
+
+  const forced = await worker.fetch(new Request('https://jidecards.com/?lang=ko-KR'), env);
+  assert.equal(forced.status, 302);
+  assert.equal(forced.headers.get('Location'), '/ko-KR/');
+  assert.match(forced.headers.get('Set-Cookie'), /jide_lang=ko-KR/);
+
+  const zhCookie = await worker.fetch(new Request('https://jidecards.com/', {
+    headers: { 'Accept-Language': 'en-US', Cookie: 'jide_lang=zh-Hans', 'User-Agent': 'Mozilla/5.0' }
+  }), env);
+  assert.equal(zhCookie.status, 200);
+  assert.equal(await zhCookie.text(), 'zh-home');
+
+  const bot = await worker.fetch(new Request('https://jidecards.com/', {
+    headers: { 'Accept-Language': 'en-US', 'User-Agent': 'GPTBot/1.0' }
+  }), env);
+  assert.equal(bot.status, 200);
+  assert.equal(await bot.text(), 'zh-home');
+});

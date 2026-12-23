@@ -2,7 +2,7 @@
 
 可塑性天赋，记得闪卡独立开发者。
 
-- 最新版本 26.12.20.15
+- 最新版本 26.11.22.19
 - 平台：HarmonyOS NEXT
 - 许可证：AGPL-3.0-or-later
 - 作者：[可塑性天赋](https://jidecards.com/about/)

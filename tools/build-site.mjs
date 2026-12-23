@@ -7,10 +7,11 @@ import { loadContent } from './site/content.mjs';
 import { createLayout } from './site/layout.mjs';
 import { renderPages } from './site/pages.mjs';
 import { renderFeeds } from './site/feeds.mjs';
+import { renderLocalizedHomePages } from './site/i18n-pages.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const content = await loadContent(root);
-const outputs = { ...renderPages(content, createLayout(content)), ...renderFeeds(content) };
+const outputs = { ...renderPages(content, createLayout(content)), ...renderFeeds(content), ...renderLocalizedHomePages(content) };
 await mkdir(path.join(content.hosting, 'assets'), { recursive: true });
 await writeFile(path.join(content.hosting, content.work.brand.logo), content.logo);
 await writeFile(path.join(content.hosting, 'data/works.json'), `${JSON.stringify(content.data, null, 2)}\n`);

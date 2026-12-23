@@ -2,7 +2,7 @@
 
 > 简单好用的闪卡软件，兼容 Anki 牌组。背单词、记知识点、备考都能用，多设备同步学习进度。现已支持鸿蒙手机、平板和电脑，iOS 和 Android 版即将推出。
 
-- 最新版本 26.12.20.15
+- 最新版本 26.11.22.19
 - 平台：HarmonyOS NEXT
 - 许可证：AGPL-3.0-or-later
 - 作者：[可塑性天赋](https://jidecards.com/about/)
@@ -27,7 +27,7 @@
 - [进阶功能与兼容性](https://jidecards.com/content/technical.md): 同步方式、备份格式、卡片模板、快捷键和 JIDE 的使用条件。
 - [独立开发声明](https://jidecards.com/content/independent-development.md): 记得闪卡项目的开发和维护归属说明。
 - [鸿蒙 Anki 使用指南：导入牌组、复习与同步](https://jidecards.com/content/harmonyos-anki-guide.md): 在 HarmonyOS NEXT 安装记得闪卡，导入 APKG 牌组、设置 FSRS 复习，用 AnkiWeb 同步学习记录，并备份卡库。
-- [26.12.20.15 更新说明](https://jidecards.com/content/releases.md): 小艺朗读新增「翻页自动朗读」，开启后，每次翻面或切换卡片都会自动朗读当前面的内容。
+- [26.11.22.19 更新说明](https://jidecards.com/content/releases.md): 新增面向鸿蒙电脑的独立应用「记得闪卡 PC」，与原版可同时安装。
 - [开发文档](https://jidecards.com/content/developers.md): 源码、模块责任、构建与验证入口。
 - [关于项目与作者](https://jidecards.com/content/about.md): 可塑性天赋，记得闪卡独立开发者。
 

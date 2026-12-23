@@ -4,7 +4,7 @@
 
 简单好用的闪卡软件，兼容 Anki 牌组。背单词、记知识点、备考都能用，多设备同步学习进度。现已支持鸿蒙手机、平板和电脑，iOS 和 Android 版即将推出。
 
-[华为应用市场免费下载](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare) · 最新版本 26.12.20.15
+[华为应用市场免费下载](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare) · 最新版本 26.11.22.19
 
 ## 三步开始
 
@@ -72,9 +72,9 @@ JIDE 入口默认显示。使用 JIDE 需要配置模型服务。使用联网检
 - [记得记忆宫殿](https://jidecards.com/assets/jidecards-26.12.17.22-desktop-07-memory-palace.png)：关联三维场景中的位置，点开方块查看对应的闪卡。
 - [同步与备份](https://jidecards.com/assets/jidecards-26.12.17.22-desktop-08-sync.png)：用 AnkiWeb 同步卡片和学习进度，将整套卡库备份到华为云空间。
 
-## 26.12.20.15 更新
+## 26.11.22.19 更新
 
-小艺朗读新增「翻页自动朗读」，开启后，每次翻面或切换卡片都会自动朗读当前面的内容。
+新增面向鸿蒙电脑的独立应用「记得闪卡 PC」，与原版可同时安装。
 
 ## 常见问题
 

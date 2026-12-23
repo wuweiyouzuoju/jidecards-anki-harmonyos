@@ -5,7 +5,7 @@
 <p align="center">
 
 [![CI](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml)
-[![Source 26.12.20.15](https://img.shields.io/badge/source-26.12.20.15-6750a4.svg)](AppScope/app.json5)
+[![Source 26.11.22.19](https://img.shields.io/badge/source-26.11.22.19-6750a4.svg)](AppScope/app.json5)
 [![HarmonyOS NEXT](https://img.shields.io/badge/platform-HarmonyOS%20NEXT-0a59f7.svg)](https://www.harmonyos.com/)
 [![AppGallery](https://img.shields.io/badge/AppGallery-Download-0a59f7.svg)](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue.svg)](LICENSE)
@@ -28,9 +28,8 @@
 
 記得閃卡以原生 ArkTS/ArkUI 建構介面，集合、模板算繪、排程與同步複用鎖定版本的 Anki Rust Core。支援 FSRS 6 記憶演算法、雙向連結與立體關聯、自研玻璃材質、小藝朗讀與翻頁自動朗讀、華為原生筆刷、記得記憶宮殿，以及 AnkiWeb、華為雲空間與裝置直連同步。
 
-**目前原始碼版本: 26.12.20.15 (versionCode 3173)**
+**目前原始碼版本: 26.11.22.19 (versionCode 3159)** · [26.11.22.19](docs/releases/26.11.22.19.md)
 
-- **26.12.20.15 更新**: 小藝朗讀新增「翻頁自動朗讀」，開啟後每次翻面或切換卡片都會自動朗讀目前頁面內容。
 - HarmonyOS 版現已可用；iOS、iPadOS 與 Android 版預計於 2027 年 1 月 15 日前推出。
 
 > 記得閃卡是獨立開源專案，與 Ankitects、AnkiWeb 或 AnkiDroid 無關，亦未獲其認可。

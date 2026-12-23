@@ -4,7 +4,7 @@
 
 项目优先服务 Agent 开发。编程 Agent 和开发者可以从项目索引找到代码入口，再按模块查看构建和验证要求。
 
-- 最新版本 26.12.20.15
+- 最新版本 26.11.22.19
 - 平台：HarmonyOS NEXT
 - 许可证：AGPL-3.0-or-later
 - 作者：[可塑性天赋](https://jidecards.com/about/)
@@ -16,7 +16,7 @@
 
 [独立开发声明](https://jidecards.com/about/independent-development/)
 
-最新版本 26.12.20.15（构建编号 3173）。
+最新版本 26.11.22.19（构建编号 3159）。
 
 [签名 HAP 开发包](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/releases/download/v26.11.09.9/jidecards-v26.11.09.9-signed.hap) · [SHA-256 校验](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/releases/download/v26.11.09.9/SHA256SUMS.txt) · [构建记录](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/releases/tag/v26.11.09.9)。
 

@@ -5,7 +5,7 @@
 <p align="center">
 
 [![CI](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/actions/workflows/ci.yml)
-[![Source 26.12.20.15](https://img.shields.io/badge/source-26.12.20.15-6750a4.svg)](AppScope/app.json5)
+[![Source 26.11.22.19](https://img.shields.io/badge/source-26.11.22.19-6750a4.svg)](AppScope/app.json5)
 [![HarmonyOS NEXT](https://img.shields.io/badge/platform-HarmonyOS%20NEXT-0a59f7.svg)](https://www.harmonyos.com/)
 [![AppGallery](https://img.shields.io/badge/AppGallery-Download-0a59f7.svg)](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue.svg)](LICENSE)
@@ -28,9 +28,8 @@
 
 JideCards はネイティブ ArkTS/ArkUI で UI を構築し、保存・テンプレート描画・スケジューリング・同期には固定バージョンの Anki Rust Core を採用しています。FSRS 6、双方向リンク、独自ガラスマテリアル、小芸読み上げ（めくり時自動読み上げ）、Huawei ネイティブブラシ、3D 記憶の宮殿、AnkiWeb / Huawei Cloud / LAN 直接同期に対応。
 
-**現在のソースバージョン: 26.12.20.15 (versionCode 3173)**
+**現在のソースバージョン: 26.11.22.19 (versionCode 3159)** · [26.11.22.19](docs/releases/26.11.22.19.md)
 
-- **26.12.20.15 更新内容**: 小芸読み上げに「めくり時自動読み上げ」を追加しました。カードをめくる・切り替えるたびに現在の面を自動で読み上げます。
 - HarmonyOS 版は提供中。iOS・iPadOS・Android 版は 2027 年 1 月 15 日までにリリース予定です。
 
 > JideCards は独立したオープンソースプロジェクトであり、Ankitects・AnkiWeb・AnkiDroid とは無関係です。
