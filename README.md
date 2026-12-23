@@ -1,6 +1,6 @@
 <h1 align="center">记得闪卡 · jidecards</h1>
 
-<p align="center"><strong>每天一点，把知识记牢。</strong><br>面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，支持鸿蒙手机、平板和电脑。</p>
+<p align="center"><strong>每天记得，记得闪卡</strong><br>简单好用的闪卡软件，兼容 Anki 牌组，现已支持鸿蒙，iOS 与 Android 版即将推出。</p>
 
 <p align="center">
 
@@ -22,6 +22,8 @@
   <a href="CHANGELOG.md">更新记录</a> ·
   <a href="https://github.com/wuweiyouzuoju/jidecards-anki-harmonyos/issues">问题反馈</a>
 </p>
+
+<p align="center"><strong>简体中文</strong> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.en-GB.md">English (UK)</a> · <a href="README.en-US.md">English (US)</a> · <a href="README.it-IT.md">Italiano</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.vi-VN.md">Tiếng Việt</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a></p>
 
 <p align="center"><img src="hosting/assets/jidecards-26.12.17.22-desktop-01-jidecards.png" alt="记得闪卡桌面端主界面" width="760"></p>
 

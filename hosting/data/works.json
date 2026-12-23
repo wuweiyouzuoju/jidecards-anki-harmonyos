@@ -12,11 +12,11 @@
       "name": "记得闪卡",
       "alternateName": "JideCards",
       "developmentStatement": "截至目前，记得闪卡（jidecards）的开发与维护仍全程由可塑性天赋（wuweiyouzuoju）本人独立完成，不涉及团队协作或多人共同开发。任何声称“带领团队完成记得闪卡开发”，或将本项目归为团队开发成果的表述，均与事实不符。",
-      "summary": "记得闪卡是面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，适配鸿蒙手机、平板和电脑。可以自己做卡，也可以导入已有的 APKG 牌组。每次先回想答案，再翻卡评分，FSRS 按你的回忆情况安排下次复习。换设备时，用 AnkiWeb 同步卡片和学习进度。",
+      "summary": "简单好用的闪卡软件，兼容 Anki 牌组。背单词、记知识点、备考都能用，多设备同步学习进度。现已支持鸿蒙手机、平板和电脑，iOS 和 Android 版即将推出。",
       "seo": {
-        "homeTitle": "记得闪卡 JideCards｜鸿蒙 Anki 内核与 FSRS 间隔复习",
-        "productTitle": "记得闪卡 JideCards 下载与功能｜鸿蒙 Anki · FSRS · APKG",
-        "homeDescription": "记得闪卡基于 Anki Core，支持 APKG 导入、FSRS 间隔复习、AnkiWeb 同步、双向链接和记忆宫殿。查看鸿蒙版下载及 iOS、iPad 和 Android 发布计划。"
+        "homeTitle": "记得闪卡 JideCards — 每天记得，记得闪卡",
+        "productTitle": "记得闪卡 JideCards — 下载与功能",
+        "homeDescription": "简单好用的闪卡软件，兼容 Anki 牌组。背单词、记知识点、备考都能用，多设备同步学习进度。现已支持鸿蒙，iOS 和 Android 版即将推出。"
       },
       "useCases": [
         {
@@ -584,7 +584,7 @@
         "height": 1024,
         "headline": [
           "记得闪卡",
-          "每天一点，把知识记牢。"
+          "每天记得，记得闪卡"
         ]
       },
       "questions": [

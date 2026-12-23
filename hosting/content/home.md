@@ -1,8 +1,8 @@
 # 记得闪卡 JideCards
 
-每天一点，把知识记牢。
+每天记得，记得闪卡
 
-记得闪卡是面向 HarmonyOS NEXT 的开源闪卡应用，兼容 Anki 牌组，适配鸿蒙手机、平板和电脑。可以自己做卡，也可以导入已有的 APKG 牌组。每次先回想答案，再翻卡评分，FSRS 按你的回忆情况安排下次复习。换设备时，用 AnkiWeb 同步卡片和学习进度。
+简单好用的闪卡软件，兼容 Anki 牌组。背单词、记知识点、备考都能用，多设备同步学习进度。现已支持鸿蒙手机、平板和电脑，iOS 和 Android 版即将推出。
 
 [华为应用市场免费下载](https://appgallery.huawei.com/app/detail?id=com.jide.kapian&channelId=SHARE&source=appshare) · 最新版本 26.12.20.15
 
